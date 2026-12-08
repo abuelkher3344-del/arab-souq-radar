@@ -12,61 +12,77 @@
     ae: './countries/uae.js'
   };
 
+  const PAGE_SIZE = 24;
+
   const PILLARS = [
     {
       id: 'malls_markets', emoji: '🏬',
-      ar: 'المولات، الهايبر، الأسواق والحراج', en: 'Malls, Hyper, Souqs & Haraj',
-      subAr: 'مولات • هايبر • شعبي • حراج', subEn: 'Malls • Hyper • Souqs • Haraj',
+      ar: 'المولات، البراندات، العاصمة والأسواق', en: 'Malls, Brands, New Cities & Souqs',
+      subAr: 'مولات • العاصمة الجديدة • براندات • هايبر • أسواق', subEn: 'Malls • New Capital • Brands • Hyper • Souqs',
       subs: [
         { id: 'all', ar: 'الكل', en: 'All' },
         { id: 'malls', ar: '🏬 مولات كبرى', en: '🏬 Major Malls' },
-        { id: 'hypermarkets', ar: '🛒 هايبر ماركت', en: '🛒 Hypermarkets' },
+        { id: 'new_capital_luxury', ar: '🏙️ العاصمة والمدن الجديدة', en: '🏙️ New Capital & Luxury' },
+        { id: 'brands_fashion', ar: '👗 براندات وملابس وعطور وأحذية', en: '👗 Brands, Perfumes & Shoes' },
+        { id: 'hypermarkets', ar: '🛒 هايبر ومتاجر كبرى', en: '🛒 Hypermarkets & Megastores' },
         { id: 'souqs', ar: '🏮 أسواق شعبية', en: '🏮 Popular Souqs' },
         { id: 'haraj', ar: '🔨 حراجات ومستعمل', en: '🔨 Haraj & Used' }
       ]
     },
     {
       id: 'wholesale_factories', emoji: '🏭',
-      ar: 'الجملة، المصانع والمناطق الصناعية', en: 'Wholesale & Factories',
-      subAr: 'مصانع • أقمشة • بلاستيك • حبوب • معدات', subEn: 'Factories • Textiles • Plastics • Grains',
+      ar: 'الجملة، المصانع والمؤسسات الإنتاجية', en: 'Wholesale, Factories & State Plants',
+      subAr: 'جملة أغذية • مصانع خاصة وحكومية • أقمشة', subEn: 'Food Wholesale • Private & State Factories',
       subs: [
         { id: 'all', ar: 'الكل', en: 'All' },
-        { id: 'factories', ar: '🏭 مصانع ومناطق صناعية', en: '🏭 Factories & Zones' },
+        { id: 'grains_food', ar: '🌾 كبار تجار جملة الأغذية', en: '🌾 Food & Grains Wholesale' },
+        { id: 'factories', ar: '🏭 مصانع ومناطق صناعية', en: '🏭 Factories & Industrial Zones' },
+        { id: 'gov_factories', ar: '🏗️ مصانع ومؤسسات حكومية', en: '🏗️ State & Gov Factories' },
         { id: 'textiles_bridal', ar: '🧵 أقمشة وملابس وعرائس', en: '🧵 Textiles & Bridal' },
         { id: 'plastics_home', ar: '🧺 بلاستيكات وأواني', en: '🧺 Plastics & Homeware' },
         { id: 'tobacco', ar: '📦 جملة السجائر والتبغ', en: '📦 Tobacco Wholesale' },
-        { id: 'grains_food', ar: '🌾 حبوب وغلال وغذائية', en: '🌾 Grains & Food' },
         { id: 'auto_agri', ar: '🚜 سيارات وجرارات ومعدات', en: '🚜 Cars, Tractors & Equip' }
       ]
     },
     {
       id: 'food_koshary', emoji: '🍲',
-      ar: 'المطاعم، أشهر الكشري والأسعار', en: 'Restaurants, Koshary & Menus',
-      subAr: 'أشهر المطاعم + قوائم الأسعار', subEn: 'Top Eateries + Price Menus',
+      ar: 'المطاعم، السلاسل، الحلويات وبلبن', en: 'Restaurants, Chains, Sweets & B.Laban',
+      subAr: 'مطاعم • بروست وسلاسل • حلويات • بلبن • كشري', subEn: 'Restaurants • Chains • Sweets • B.Laban • Koshary',
       subs: [
         { id: 'all', ar: 'الكل', en: 'All' },
-        { id: 'koshary', ar: '🍲 أشهر محلات الكشري', en: '🍲 Famous Koshary' },
-        { id: 'restaurants', ar: '🍖 أشهر المطاعم الكبرى', en: '🍖 Top Restaurants' }
+        { id: 'restaurants', ar: '🍖 أشهر المطاعم الكبرى', en: '🍖 Top Restaurants' },
+        { id: 'fastfood_chains', ar: '🍗 سلاسل البروست والوجبات السريعة', en: '🍗 Broast & Fast Food Chains' },
+        { id: 'sweets_blaban', ar: '🍮 الحلويات وبلبن وسلاسله', en: '🍮 Sweets & B.Laban Group' },
+        { id: 'koshary', ar: '🍲 أشهر محلات الكشري', en: '🍲 Famous Koshary' }
       ]
     },
     {
       id: 'tourism_religion_parks', emoji: '🕌',
-      ar: 'المعالم، المساجد، الكنائس والحدائق', en: 'Landmarks, Worship & Parks',
-      subAr: 'سياحة • مساجد • كنائس • فسح', subEn: 'Tourism • Mosques • Churches • Parks',
+      ar: 'المعالم، المساجد، الكنائس، المصايف والفنادق', en: 'Landmarks, Worship, Resorts & Hotels',
+      subAr: 'سياحة • مساجد • كنائس • حدائق • مصايف • فنادق', subEn: 'Tourism • Mosques • Churches • Resorts • Hotels',
       subs: [
         { id: 'all', ar: 'الكل', en: 'All' },
-        { id: 'landmarks', ar: '🏛️ معالم سياحية وتاريخية', en: '🏛️ Landmarks' },
+        { id: 'landmarks', ar: '🏛️ معالم سياحية وتاريخية', en: '🏛️ Tourism & Landmarks' },
+        { id: 'riyadh_season', ar: '🎡 موسم الرياض والفعاليات', en: '🎡 Riyadh Season & Events' },
+        { id: 'resorts_beaches', ar: '🏖️ المصايف والقرى السياحية', en: '🏖️ Resorts & Beaches' },
+        { id: 'hotels', ar: '🏨 أشهر الفنادق والأوتيلات', en: '🏨 Top Hotels & Resorts' },
+        { id: 'nile_cruises', ar: '⛵ مراكب النيل والرحلات النيلية', en: '⛵ Nile Cruises & Boats' },
         { id: 'mosques', ar: '🕌 أشهر المساجد', en: '🕌 Famous Mosques' },
-        { id: 'churches', ar: '⛪ أشهر الكنائس والتراث', en: '⛪ Churches & Heritage' },
-        { id: 'parks_outings', ar: '🌳 حدائق ورحلات وفسح', en: '🌳 Parks & Outings' }
+        { id: 'churches', ar: '⛪ أشهر الكنائس والأديرة', en: '⛪ Churches & Monasteries' },
+        { id: 'parks_outings', ar: '🌳 الحدائق العامة والمنتزهات', en: '🌳 Public Parks & Outings' }
       ]
     },
     {
       id: 'government', emoji: '🏛️',
-      ar: 'المصالح الحكومية والخدمات', en: 'Government & Official Offices',
-      subAr: 'جوازات • مكاتب عمل • خدمات', subEn: 'Passports • Labor • Civil Services',
+      ar: 'الجهات الحكومية، الشرطة، الشهر العقاري والسفارات', en: 'Government, Police, Notary & Embassies',
+      subAr: 'شرطة • شهر عقاري • وزارات • إعلام • سفارات', subEn: 'Police • Notary • Ministries • Media • Embassies',
       subs: [
         { id: 'all', ar: 'الكل', en: 'All' },
+        { id: 'police', ar: '🚓 أقسام الشرطة والنجدة', en: '🚓 Police Stations & Emergency' },
+        { id: 'notary', ar: '📜 مكاتب الشهر العقاري', en: '📜 Notary Public Offices' },
+        { id: 'ministries_parliament', ar: '🏛️ الوزارات والبرلمان والشيوخ', en: '🏛️ Ministries & Parliament' },
+        { id: 'media_tv', ar: '📺 ماسبيرو والإعلام والتلفزيون', en: '📺 Media & TV HQs' },
+        { id: 'embassies', ar: '🌐 السفارات والقنصليات', en: '🌐 Embassies & Consulates' },
         { id: 'passports', ar: '🛂 الجوازات والإقامة', en: '🛂 Passports & Visas' },
         { id: 'labor', ar: '💼 مكاتب العمل', en: '💼 Labor Offices' },
         { id: 'gov_services', ar: '🪪 أحوال ومرور وخدمات', en: '🪪 Civil & Other Services' }
@@ -80,10 +96,14 @@
       online: 'أونلاين + جاهز أوفلاين',
       offline: 'وضع الأوفلاين (يعمل بالكامل)',
       country_eg: 'مصر', country_sa: 'السعودية', country_ae: 'الإمارات',
-      searchPlaceholder: 'ابحث بالاسم، المنتج، المصنع، الكشري، الجوازات، المنطقة، أو السعر...',
+      searchPlaceholder: 'ابحث بالاسم، المدينة، الحي، مطعم، بلبن، البيك، مصيف، فندق، قسم شرطة، شهر عقاري، سفارة...',
       allSections: 'جميع الأقسام',
       results: 'نتيجة',
       openMaps: 'افتح على خرائط جوجل',
+      callNow: 'اتصال',
+      loadMore: 'عرض المزيد',
+      showAllNow: 'عرض الكل',
+      remaining: 'متبقي',
       singleBranch: 'فرع واحد رئيسي',
       multiBranch: 'عدة فروع',
       keyBranches: 'أهم الفروع (اضغط على أي فرع للفتح على الخريطة):',
@@ -137,10 +157,14 @@
       online: 'Online + Offline Ready',
       offline: 'Offline Mode (100% Active)',
       country_eg: 'Egypt', country_sa: 'Saudi Arabia', country_ae: 'UAE',
-      searchPlaceholder: 'Search by name, product, factory, koshary, passports, area, or price...',
+      searchPlaceholder: 'Search name, city, area, restaurant, B.Laban, AlBaik, resort, hotel, police, embassy...',
       allSections: 'All Sections',
       results: 'results',
       openMaps: 'Open in Google Maps',
+      callNow: 'Call',
+      loadMore: 'Load More',
+      showAllNow: 'Show All',
+      remaining: 'more',
       singleBranch: 'Single Main Branch',
       multiBranch: 'Multiple Branches',
       keyBranches: 'Key Branches (Tap any branch to open on Google Maps):',
@@ -211,6 +235,8 @@
   let activeSub = 'all';
   let activeCity = 'all';
   let searchQuery = '';
+  let visibleCount = PAGE_SIZE;
+  let searchDebounce = null;
   let dealsFilter = 'all';
   let liveFeedCache = null;
   let cameraStream = null;
@@ -266,10 +292,28 @@
       .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
   }
 
+  function indexCountryData(data) {
+    if (!data || data._indexed) return;
+    const cityMap = {};
+    (data.cities || []).forEach((c) => { cityMap[c.id] = `${c.ar} ${c.en}`; });
+    (data.places || []).forEach((pl) => {
+      pl._searchIndex = normalizeText([
+        pl.nameAr, pl.nameEn, pl.areaAr, pl.areaEn,
+        cityMap[pl.city] || '',
+        pl.descAr, pl.descEn, pl.phone || '',
+        ...(pl.specialtiesAr || []), ...(pl.specialtiesEn || []),
+        ...(pl.branches || []).map((b) => `${b.ar} ${b.en}`),
+        ...(pl.menu || []).map((m) => `${m.itemAr} ${m.itemEn} ${m.price}`)
+      ].join(' '));
+    });
+    data._indexed = true;
+  }
+
   // ==================== ON-DEMAND COUNTRY LOADER ====================
   function loadCountryModule(code) {
     return new Promise((resolve, reject) => {
       if (window.SOUQ_COUNTRIES && window.SOUQ_COUNTRIES[code]) {
+        indexCountryData(window.SOUQ_COUNTRIES[code]);
         return resolve(window.SOUQ_COUNTRIES[code]);
       }
       const script = document.createElement('script');
@@ -277,6 +321,7 @@
       script.async = true;
       script.onload = () => {
         if (window.SOUQ_COUNTRIES && window.SOUQ_COUNTRIES[code]) {
+          indexCountryData(window.SOUQ_COUNTRIES[code]);
           resolve(window.SOUQ_COUNTRIES[code]);
         } else {
           reject(new Error('Country module failed to register'));
@@ -338,6 +383,8 @@
     if (!COUNTRY_FILES[code]) return;
     state.country = code;
     activeCity = 'all';
+    activeSub = 'all';
+    visibleCount = PAGE_SIZE;
     document.querySelectorAll('.country-btn').forEach((btn) => {
       btn.classList.toggle('active', btn.dataset.country === code);
     });
@@ -408,32 +455,40 @@
     } else {
       const pObj = PILLARS.find((p) => p.id === activePillar);
       heading.textContent = `${pObj.emoji} ${isAr ? pObj.ar : pObj.en}`;
+      const pillarPlaces = data.places.filter((pl) => pl.pillar === activePillar && (activeCity === 'all' || pl.city === activeCity));
+      const availableSubs = pObj.subs.filter((s) => {
+        if (s.id === 'all') return true;
+        return data.places.some((pl) => pl.pillar === activePillar && pl.sub === s.id);
+      });
+      if (activeSub !== 'all' && !availableSubs.some((s) => s.id === activeSub)) {
+        activeSub = 'all';
+      }
       subWrap.innerHTML = `
         <button type="button" class="chip" data-jump-pillar="all">${isAr ? '↩ كل الأقسام' : '↩ All Sections'}</button>
-        ${pObj.subs.map((s) => `
-          <button type="button" class="chip ${activeSub === s.id ? 'active' : ''}" data-sub="${s.id}">
-            ${esc(isAr ? s.ar : s.en)}
-          </button>
-        `).join('')}
+        ${availableSubs.map((s) => {
+          const cnt = s.id === 'all' ? pillarPlaces.length : pillarPlaces.filter((pl) => pl.sub === s.id).length;
+          return `
+            <button type="button" class="chip ${activeSub === s.id ? 'active' : ''}" data-sub="${s.id}">
+              ${esc(isAr ? s.ar : s.en)} <span class="sub-count">${cnt}</span>
+            </button>
+          `;
+        }).join('')}
       `;
     }
 
-    // 4. Filter Places
+    // 4. Filter Places (Ultra-Fast Pre-Indexed Search)
     const q = normalizeText(searchQuery.trim());
+    const qTokens = q ? q.split(/\s+/).filter(Boolean) : [];
     const filtered = data.places.filter((pl) => {
       if (activePillar !== 'all' && pl.pillar !== activePillar) return false;
       if (activeSub !== 'all' && pl.sub !== activeSub) return false;
       if (activeCity !== 'all' && pl.city !== activeCity) return false;
-      if (!q) return true;
-      const customItems = state.customMenus[pl.id] || [];
-      const allMenu = [...(pl.menu || []), ...customItems];
-      const hay = normalizeText([
-        pl.nameAr, pl.nameEn, pl.areaAr, pl.areaEn, pl.descAr, pl.descEn,
-        ...(pl.specialtiesAr || []), ...(pl.specialtiesEn || []),
-        ...(pl.branches || []).map((b) => `${b.ar} ${b.en}`),
-        ...allMenu.map((m) => `${m.itemAr} ${m.itemEn} ${m.price}`)
-      ].join(' '));
-      return hay.includes(q);
+      if (!qTokens.length) return true;
+      const customItems = state.customMenus[pl.id];
+      const hay = customItems && customItems.length
+        ? `${pl._searchIndex || ''} ${normalizeText(customItems.map((m) => `${m.itemAr} ${m.itemEn} ${m.price}`).join(' '))}`
+        : (pl._searchIndex || '');
+      return qTokens.every((tok) => hay.includes(tok));
     });
 
     document.getElementById('resultsCountBadge').textContent = `${filtered.length} ${t('results')}`;
@@ -443,7 +498,20 @@
       return;
     }
 
-    grid.innerHTML = filtered.map((pl) => renderPlaceCard(pl, data.code)).join('');
+    const slice = filtered.slice(0, visibleCount);
+    const remaining = filtered.length - slice.length;
+    const loadMoreHtml = remaining > 0 ? `
+      <div class="load-more-wrap">
+        <button type="button" class="btn btn-primary" data-load-more="1">
+          ⬇️ ${esc(t('loadMore'))} (${remaining} ${esc(t('remaining'))})
+        </button>
+        <button type="button" class="btn btn-outline btn-sm" data-show-all="1">
+          ${esc(t('showAllNow'))} (${filtered.length})
+        </button>
+      </div>
+    ` : '';
+
+    grid.innerHTML = slice.map((pl) => renderPlaceCard(pl, data.code)).join('') + loadMoreHtml;
   }
 
   function renderPlaceCard(pl, countryCode) {
@@ -534,8 +602,9 @@
           ${(isAr ? pl.specialtiesAr : pl.specialtiesEn).map((sp) => `<span class="tag-pill">${esc(sp)}</span>`).join('')}
         </div>
 
-        <div style="font-size:0.82rem;color:var(--text-muted);font-weight:700;">
-          🕒 ${esc(isAr ? pl.hoursAr : pl.hoursEn)}
+        <div style="font-size:0.82rem;color:var(--text-muted);font-weight:700;display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+          <span>🕒 ${esc(isAr ? pl.hoursAr : pl.hoursEn)}</span>
+          ${pl.phone ? `<span class="phone-pill" dir="ltr">📞 ${esc(pl.phone)}</span>` : ''}
         </div>
 
         ${branchesHtml}
@@ -546,6 +615,7 @@
           <a class="btn btn-primary btn-grow" href="${mapsUrl(pl.mapQuery)}" target="_blank" rel="noopener noreferrer">
             🗺️ ${esc(t('openMaps'))}
           </a>
+          ${pl.phone ? `<a class="btn btn-outline btn-sm" href="tel:${esc(pl.phone.replace(/[^+\d]/g, ''))}">📞 ${esc(t('callNow'))}</a>` : ''}
         </div>
       </article>
     `;
@@ -863,16 +933,19 @@
 
     document.getElementById('settingsQuickBtn').addEventListener('click', () => switchView('settings'));
 
-    // Global Search
+    // Global Search (Debounced for 60fps mobile typing)
     const searchInput = document.getElementById('globalSearch');
     const clearBtn = document.getElementById('clearSearchBtn');
     searchInput.addEventListener('input', () => {
       searchQuery = searchInput.value;
+      visibleCount = PAGE_SIZE;
       clearBtn.classList.toggle('visible', searchQuery.length > 0);
-      renderDirectory();
+      clearTimeout(searchDebounce);
+      searchDebounce = setTimeout(renderDirectory, 75);
     });
     clearBtn.addEventListener('click', () => {
       searchQuery = '';
+      visibleCount = PAGE_SIZE;
       searchInput.value = '';
       clearBtn.classList.remove('visible');
       renderDirectory();
@@ -880,9 +953,21 @@
 
     // Delegated Clicks inside App Main
     document.querySelector('.app-main').addEventListener('click', (e) => {
+      if (e.target.closest('[data-load-more]')) {
+        visibleCount += PAGE_SIZE;
+        renderDirectory();
+        return;
+      }
+      if (e.target.closest('[data-show-all]')) {
+        visibleCount = 9999;
+        renderDirectory();
+        return;
+      }
+
       const cityBtn = e.target.closest('[data-city]');
       if (cityBtn) {
         activeCity = cityBtn.dataset.city;
+        visibleCount = PAGE_SIZE;
         renderDirectory();
         return;
       }
@@ -892,6 +977,7 @@
         const pid = pillarBtn.dataset.pillar;
         activePillar = activePillar === pid ? 'all' : pid;
         activeSub = 'all';
+        visibleCount = PAGE_SIZE;
         renderDirectory();
         return;
       }
@@ -900,6 +986,7 @@
       if (jumpBtn) {
         activePillar = jumpBtn.dataset.jumpPillar;
         activeSub = 'all';
+        visibleCount = PAGE_SIZE;
         renderDirectory();
         return;
       }
@@ -907,6 +994,7 @@
       const subBtn = e.target.closest('[data-sub]');
       if (subBtn) {
         activeSub = subBtn.dataset.sub;
+        visibleCount = PAGE_SIZE;
         renderDirectory();
         return;
       }

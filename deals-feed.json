@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-08T05:50:00+03:00",
-  "version": "1.0.0",
+  "updatedAt": "2026-12-08T07:10:00+03:00",
+  "version": "2.0.0",
   "liveHighlights": {
     "eg": [
       {
@@ -20,6 +20,24 @@
         "noteAr": "يشمل باقات السوبر ماركت والأدوات المنزلية في القاهرة والإسكندرية",
         "noteEn": "Includes supermarket bundles & homeware in Cairo & Alexandria",
         "mapQuery": "Carrefour Egypt"
+      },
+      {
+        "id": "eg-live-2",
+        "titleAr": "باقة اللمة العائلية: قشطوطة + كشري حلو + أرز بلبن — بلبن",
+        "titleEn": "Family Gathering Box: Qashtouta + Sweet Koshary + Rice Pudding — B.Laban",
+        "storeAr": "بلبن مصر (B.Laban)",
+        "storeEn": "B.Laban Egypt",
+        "category": "food_koshary",
+        "oldPrice": 320,
+        "newPrice": 255,
+        "discountPct": 20,
+        "validUntilAr": "متاح في جميع فروع الجمهورية",
+        "validUntilEn": "Available across Egypt branches",
+        "badgeAr": "عرض بلبن",
+        "badgeEn": "B.LABAN DEAL",
+        "noteAr": "اختر النكهات المفضلة (مانجو، فستق، لوتس، نوتيلا) في كل الفروع",
+        "noteEn": "Choose your favorite flavors across all nationwide branches",
+        "mapQuery": "بلبن B.Laban القاهرة"
       }
     ],
     "sa": [
@@ -40,6 +58,24 @@
         "noteAr": "ساري في الرياض وجدة والشرقية والقصيم",
         "noteEn": "Valid across Riyadh, Jeddah, Eastern Province & Qassim",
         "mapQuery": "أسواق العثيم الرياض"
+      },
+      {
+        "id": "sa-live-2",
+        "titleAr": "عروض موسم الرياض والمطاعم: وجبات العائلة في البيك وماكدونالدز وبلبن",
+        "titleEn": "Riyadh Season & Dining Radar: Family Combos at AlBaik, McDonald's & B.Laban",
+        "storeAr": "موسم الرياض والمطاعم",
+        "storeEn": "Riyadh Season & Dining",
+        "category": "food_koshary",
+        "oldPrice": 115,
+        "newPrice": 85,
+        "discountPct": 26,
+        "validUntilAr": "محدّث اليوم — الرياض وجدة والشرقية",
+        "validUntilEn": "Updated Today — Riyadh, Jeddah & Eastern",
+        "badgeAr": "موسم الرياض",
+        "badgeEn": "RIYADH SEASON",
+        "noteAr": "اكتشف فروع البيك وماك وبلبن القريبة من البوليفارد ووجهات الموسم",
+        "noteEn": "Find AlBaik, McDonald's & B.Laban branches near Boulevard & Season zones",
+        "mapQuery": "Boulevard City Riyadh"
       }
     ],
     "ae": [

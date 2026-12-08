@@ -1,5 +1,5 @@
 /* Service Worker — Offline-First PWA for Arab Souq & Deals Radar */
-const CACHE_NAME = 'arab-souq-radar-v1.0.0';
+const CACHE_NAME = 'arab-souq-radar-v2.0.0';
 const CORE_ASSETS = [
   './',
   './index.html',

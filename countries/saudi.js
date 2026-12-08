@@ -7,11 +7,12 @@ window.SOUQ_COUNTRIES.sa = {
   currency: { code: 'SAR', symbolAr: 'ر.س', symbolEn: 'SAR' },
   cities: [
     { id: 'all', ar: 'كل المدن', en: 'All Cities' },
-    { id: 'riyadh', ar: 'الرياض والخرج', en: 'Riyadh & Al-Kharj' },
-    { id: 'jeddah', ar: 'جدة ومكة والمدينة', en: 'Jeddah, Makkah & Madinah' },
-    { id: 'eastern', ar: 'الشرقية (الدمام، الخبر، الجبيل)', en: 'Eastern Province (Dammam, Khobar, Jubail)' },
+    { id: 'riyadh', ar: 'الرياض وموسم الرياض', en: 'Riyadh & Riyadh Season' },
+    { id: 'jeddah', ar: 'جدة', en: 'Jeddah' },
+    { id: 'makkah_madinah', ar: 'مكة المكرمة والمدينة المنورة', en: 'Makkah & Madinah' },
+    { id: 'eastern', ar: 'الشرقية (الدمام، الخبر، الظهران، الجبيل)', en: 'Eastern Province (Dammam, Khobar, Dhahran)' },
     { id: 'qassim', ar: 'القصيم (بريدة وعنيزة)', en: 'Qassim (Buraidah & Unaizah)' },
-    { id: 'north_south', ar: 'العُلا وأبها والمناطق', en: 'AlUla, Abha & Regions' }
+    { id: 'north_south', ar: 'أبها، الطائف، العُلا وتبوك', en: 'Abha, Taif, AlUla & Tabuk' }
   ],
   deals: [
     {
@@ -617,6 +618,1085 @@ window.SOUQ_COUNTRIES.sa = {
           'Saudi Business Center unifies Commerce, Municipality, ZATCA & Chamber services.'
         ]
       }
+    },
+    // ==================== V2.0 COMPREHENSIVE SAUDI EXPANSION ====================
+    {
+      "id": "sa-food-albaik-regions",
+      "pillar": "food_koshary",
+      "sub": "fastfood_chains",
+      "city": "riyadh",
+      "nameAr": "فروع البيك (AlBaik) في الرياض والشرقية والقصيم وأبها وتبوك ومكة والمدينة",
+      "nameEn": "AlBaik Regional Branches (Riyadh, Eastern, Qassim, Abha, Tabuk, Makkah & Madinah)",
+      "areaAr": "انتشار واسع في جميع مناطق المملكة — الرقم الموحد: 8002442245",
+      "areaEn": "Nationwide across KSA — Toll-Free: 8002442245",
+      "descAr": "دليل مجمّع وموسّع لأبرز فروع ومناطق البيك خارج جدة في الرياض (ظهرة لبن، السليمانية، طويق، مخرج 15، محطات المترو والمطارات)، الدمام والخبر والجبيل، بريدة وعنيزة، مكة والمدينة، الطائف، أبها، وتبوك.",
+      "descEn": "Expanded regional locator for AlBaik branches across Riyadh, Dammam/Khobar, Qassim, Makkah, Madinah, Taif, Abha, and Tabuk.",
+      "specialtiesAr": [
+        "بروست البيك 4 قطع",
+        "مسحب البيك حراق وعادي",
+        "جمبري البيك",
+        "فروع الرياض والشرقية والقصيم"
+      ],
+      "specialtiesEn": [
+        "AlBaik Broast",
+        "Spicy & Regular Musahab",
+        "Value Shrimp",
+        "Nationwide Branches"
+      ],
+      "hoursAr": "يومياً 11:00 ص – 2:00 ص (وفروع الحرمين والمطارات 24 ساعة)",
+      "hoursEn": "Daily 11:00 AM – 2:00 AM (Haramain & Airports 24h)",
+      "phone": "8002442245",
+      "branchesType": "multi",
+      "branches": [
+        {
+          "ar": "البيك الرياض — ظهرة لبن، السليمانية، طويق، مخرج 15",
+          "en": "AlBaik Riyadh — Major Branches",
+          "mapQuery": "البيك الرياض"
+        },
+        {
+          "ar": "البيك مكة المكرمة والمدينة المنورة — المنطقة المركزية والعزيزية",
+          "en": "AlBaik Makkah & Madinah",
+          "mapQuery": "البيك مكة المكرمة"
+        },
+        {
+          "ar": "البيك الشرقية — الدمام، الخبر، الظهران، الجبيل، الأحساء",
+          "en": "AlBaik Eastern Province",
+          "mapQuery": "البيك الدمام الخبر"
+        },
+        {
+          "ar": "البيك القصيم — بريدة وعنيزة",
+          "en": "AlBaik Qassim — Buraidah & Unaizah",
+          "mapQuery": "البيك بريدة القصيم"
+        },
+        {
+          "ar": "البيك الطائف وأبها وتبوك وحائل",
+          "en": "AlBaik Taif, Abha, Tabuk & Hail",
+          "mapQuery": "البيك أبها"
+        }
+      ],
+      "mapQuery": "البيك الرياض السعودية",
+      "menu": [
+        {
+          "itemAr": "وجبة بروست 4 قطع دجاج + بطاطس + ثوم",
+          "itemEn": "4-Piece Broast Chicken Meal",
+          "price": 19,
+          "unitAr": "ر.س",
+          "unitEn": "SAR"
+        },
+        {
+          "itemAr": "وجبة مسحب 7 قطع / 10 قطع",
+          "itemEn": "7 / 10-Piece Musahab Meal",
+          "price": 17,
+          "unitAr": "ر.س",
+          "unitEn": "SAR"
+        },
+        {
+          "itemAr": "ساندوتش بيج بيك / فيليه دجاج",
+          "itemEn": "Big Baik / Chicken Fillet Sandwich",
+          "price": 14,
+          "unitAr": "ر.س",
+          "unitEn": "SAR"
+        }
+      ]
+    },
+    {
+      "id": "sa-food-mcdonalds-ksa",
+      "pillar": "food_koshary",
+      "sub": "fastfood_chains",
+      "city": "riyadh",
+      "nameAr": "ماكدونالدز السعودية (McDonald's KSA) — فروع ومناطق المملكة",
+      "nameEn": "McDonald's Saudi Arabia — Nationwide Branches",
+      "areaAr": "الرياض • جدة • الدمام والخبر • مكة والمدينة • القصيم • أبها وتبوك",
+      "areaEn": "Riyadh • Jeddah • Eastern • Makkah & Madinah • Qassim • Abha",
+      "descAr": "أكثر من 400 فرع في جميع مدن ومحافظات السعودية بخدمة طلبات السيارات (Drive-Thru)، ماك كافيه، الفطور الصباحي، والتوصيل السريع على مدار الساعة.",
+      "descEn": "400+ branches across Saudi Arabia with 24/7 Drive-Thru, McCafé, breakfast menus, and nationwide delivery.",
+      "specialtiesAr": [
+        "بيج ماك وماك أرابيا",
+        "طلبات السيارات 24 ساعة",
+        "فطور ماكدونالدز",
+        "توصيل سريع"
+      ],
+      "specialtiesEn": [
+        "Big Mac & McArabia",
+        "24h Drive-Thru",
+        "Breakfast Menu",
+        "Fast Delivery"
+      ],
+      "hoursAr": "معظم الفروع 24 ساعة يومياً",
+      "hoursEn": "Most branches open 24/7",
+      "phone": "920006200",
+      "branchesType": "multi",
+      "branches": [
+        {
+          "ar": "ماكدونالدز الرياض — العليا، التحلية، النخيل، طريق الملك فهد",
+          "en": "McDonald's Riyadh Branches",
+          "mapQuery": "ماكدونالدز الرياض"
+        },
+        {
+          "ar": "ماكدونالدز جدة — التحلية، الكورنيش، السلامة، رد سي مول",
+          "en": "McDonald's Jeddah Branches",
+          "mapQuery": "ماكدونالدز جدة"
+        },
+        {
+          "ar": "ماكدونالدز الشرقية — الخبر، الدمام، الظهران، الجبيل",
+          "en": "McDonald's Eastern Province",
+          "mapQuery": "ماكدونالدز الخبر الدمام"
+        },
+        {
+          "ar": "ماكدونالدز مكة والمدينة والقصيم وأبها وتبوك",
+          "en": "McDonald's Makkah, Madinah, Qassim & Abha",
+          "mapQuery": "ماكدونالدز مكة المكرمة"
+        }
+      ],
+      "mapQuery": "McDonalds Riyadh Saudi Arabia",
+      "menu": [
+        {
+          "itemAr": "وجبة بيج ماك / ماك أرابيا وسط",
+          "itemEn": "Big Mac / McArabia Meal",
+          "price": 29,
+          "unitAr": "ر.س",
+          "unitEn": "SAR"
+        },
+        {
+          "itemAr": "وجبة جراند تشيكن سبيشال",
+          "itemEn": "Grand Chicken Special Meal",
+          "price": 32,
+          "unitAr": "ر.س",
+          "unitEn": "SAR"
+        },
+        {
+          "itemAr": "ماك فلوري أوريو / كيت كات",
+          "itemEn": "McFlurry Oreo / KitKat",
+          "price": 13,
+          "unitAr": "ر.س",
+          "unitEn": "SAR"
+        }
+      ]
+    },
+    {
+      "id": "sa-food-blaban-ksa",
+      "pillar": "food_koshary",
+      "sub": "sweets_blaban",
+      "city": "riyadh",
+      "nameAr": "بلبن السعودية (B.Laban KSA) — فروع الرياض وجدة والشرقية ومكة والمدينة",
+      "nameEn": "B.Laban Saudi Arabia — Riyadh, Jeddah, Eastern, Makkah & Madinah",
+      "areaAr": "الرياض • جدة • الدمام والخبر • مكة المكرمة • المدينة المنورة",
+      "areaEn": "Riyadh • Jeddah • Dammam/Khobar • Makkah • Madinah",
+      "descAr": "فروع سلسلة الحلويات والألبان الشهيرة «بلبن» في المملكة العربية السعودية؛ تقدم القشطوطة، الكشري الحلو، الأرز بلبن، أم علي، ولهاليبو يحوح بأجواء حيوية طوال اليوم وحتى الفجر.",
+      "descEn": "The viral Egyptian dessert chain B.Laban across Saudi Arabia, serving Qashtouta, Sweet Koshary, creamy Rice Pudding, and Om Ali.",
+      "specialtiesAr": [
+        "قشطوطة بلبن",
+        "كشري بلبن الحلو",
+        "أرز بلبن بالفستق والمانجو",
+        "فروع الرياض وجدة والخبر"
+      ],
+      "specialtiesEn": [
+        "Qashtouta",
+        "Sweet Koshary",
+        "Pistachio & Mango Rice Pudding",
+        "KSA Branches"
+      ],
+      "hoursAr": "يومياً 12:00 ظ – 3:00 ص",
+      "hoursEn": "Daily 12:00 PM – 3:00 AM",
+      "branchesType": "multi",
+      "branches": [
+        {
+          "ar": "بلبن الرياض — التحلية، العليا، الصحافة، النخيل، السويدي",
+          "en": "B.Laban Riyadh Branches",
+          "mapQuery": "بلبن الرياض السعودية"
+        },
+        {
+          "ar": "بلبن جدة — شارع التحلية، حراء، السلامة، الحمدانية",
+          "en": "B.Laban Jeddah Branches",
+          "mapQuery": "بلبن جدة السعودية"
+        },
+        {
+          "ar": "بلبن الدمام والخبر — الكورنيش وحي الشاطئ والعقربية",
+          "en": "B.Laban Dammam & Khobar",
+          "mapQuery": "بلبن الخبر الدمام"
+        },
+        {
+          "ar": "بلبن مكة المكرمة والمدينة المنورة",
+          "en": "B.Laban Makkah & Madinah",
+          "mapQuery": "بلبن مكة المكرمة"
+        }
+      ],
+      "mapQuery": "بلبن الرياض السعودية",
+      "menu": [
+        {
+          "itemAr": "قشطوطة مانجو / فستق / لوتس / نوتيلا",
+          "itemEn": "Qashtouta (Mango/Pistachio/Lotus)",
+          "price": 24,
+          "unitAr": "ر.س",
+          "unitEn": "SAR"
+        },
+        {
+          "itemAr": "كشري بلبن الحلو",
+          "itemEn": "B.Laban Sweet Koshary",
+          "price": 27,
+          "unitAr": "ر.س",
+          "unitEn": "SAR"
+        },
+        {
+          "itemAr": "أرز بلبن بالآيس كريم والمكسرات",
+          "itemEn": "Rice Pudding with Ice Cream & Nuts",
+          "price": 18,
+          "unitAr": "ر.س",
+          "unitEn": "SAR"
+        }
+      ]
+    },
+    {
+      "id": "sa-food-altazaj-herfy-kudu-kfc",
+      "pillar": "food_koshary",
+      "sub": "fastfood_chains",
+      "city": "jeddah",
+      "nameAr": "الطازج (Al Tazaj) • هرفي (Herfy) • كودو (Kudu) • كنتاكي السعودية",
+      "nameEn": "Al Tazaj • Herfy • Kudu • KFC Saudi Arabia",
+      "areaAr": "فروع منتشرة في جميع مدن ومحافظات المملكة",
+      "areaEn": "Nationwide across all Saudi cities",
+      "descAr": "أكبر سلاسل المطاعم السريعة السعودية والعالمية: فروج الطازج المشوي وكبسة الطازج، برجر هرفي السعودي، ساندوتشات كودو الطازجة، وكنتاكي السعودية.",
+      "descEn": "Saudi Arabia's flagship homegrown and global quick-service chains: Al Tazaj grilled chicken, Herfy burgers, Kudu sandwiches, and KFC.",
+      "specialtiesAr": [
+        "فروج الطازج المشوي",
+        "برجر هرفي السعودي",
+        "كودو ساندوتشات طازجة",
+        "كنتاكي وبروست"
+      ],
+      "specialtiesEn": [
+        "Al Tazaj Grilled Chicken",
+        "Herfy Burgers",
+        "Kudu Sandwiches",
+        "KFC KSA"
+      ],
+      "hoursAr": "يومياً 10:00 ص – 2:00 ص",
+      "hoursEn": "Daily 10:00 AM – 2:00 AM",
+      "phone": "920011200",
+      "branchesType": "multi",
+      "branches": [
+        {
+          "ar": "الطازج (Al Tazaj) — جدة ومكة والرياض والشرقية",
+          "en": "Al Tazaj — Nationwide",
+          "mapQuery": "مطعم الطازج جدة"
+        },
+        {
+          "ar": "هرفي (Herfy) — أكثر من 380 فرعاً بالمملكة",
+          "en": "Herfy — Nationwide",
+          "mapQuery": "هرفي الرياض"
+        },
+        {
+          "ar": "كودو (Kudu) — الرياض وجدة والشرقية",
+          "en": "Kudu — Nationwide",
+          "mapQuery": "كودو الرياض"
+        },
+        {
+          "ar": "كنتاكي السعودية (KFC KSA) — جميع المدن",
+          "en": "KFC Saudi Arabia",
+          "mapQuery": "KFC Riyadh"
+        }
+      ],
+      "mapQuery": "مطعم الطازج جدة السعودية"
+    },
+    {
+      "id": "sa-food-najd-suhail-raydan-abouzaid",
+      "pillar": "food_koshary",
+      "sub": "restaurants",
+      "city": "riyadh",
+      "nameAr": "القرية النجدية • سهيل • الناضج • السدة • ريدان • أبو زيد • عمو حمزة",
+      "nameEn": "Najd Village • Suhail • Al-Nadeeg • Al-Saddah • Raydan • Abo Zaid • Amo Hamza",
+      "areaAr": "الرياض • جدة • مكة والمدينة • الدمام والخبر",
+      "areaEn": "Riyadh • Jeddah • Makkah/Madinah • Eastern Province",
+      "descAr": "أشهر المطاعم السعودية التراثية والشعبية والبحرية: القرية النجدية وسهيل للمطبخ النجدي الفاخر، الناضج والسدة وريدان للمندي والمظبي والمثلوثة، أبو زيد للمعصوب والفول، وعمو حمزة للأسماك.",
+      "descEn": "Saudi Arabia's finest traditional, Mandi, and seafood restaurants: Najd Village, Suhail, Al-Nadeeg, Raydan, Abo Zaid, and Amo Hamza.",
+      "specialtiesAr": [
+        "أكل نجدي فاخر (القرية النجدية وسهيل)",
+        "مندي ومظبي (ريدان والناضج والسدة)",
+        "فول ومعصوب أبو زيد",
+        "أسماك عمو حمزة"
+      ],
+      "specialtiesEn": [
+        "Najdi Cuisine",
+        "Mandi & Mathbi",
+        "Abo Zaid Masoub & Foul",
+        "Amo Hamza Seafood"
+      ],
+      "hoursAr": "يومياً 12:00 ظ – 12:30 ص (أبو زيد من 6:00 ص)",
+      "hoursEn": "Daily 12:00 PM – 12:30 AM (Abo Zaid from 6 AM)",
+      "branchesType": "multi",
+      "branches": [
+        {
+          "ar": "القرية النجدية وسهيل — الرياض",
+          "en": "Najd Village & Suhail — Riyadh",
+          "mapQuery": "القرية النجدية الرياض"
+        },
+        {
+          "ar": "مطاعم الناضج والسدة — الرياض والشرقية",
+          "en": "Al-Nadeeg & Al-Saddah — Riyadh & Eastern",
+          "mapQuery": "مطعم الناضج الرياض"
+        },
+        {
+          "ar": "مطاعم ريدان للمندي — جدة ومكة والرياض",
+          "en": "Raydan Mandi — Jeddah & KSA",
+          "mapQuery": "مطعم ريدان جدة"
+        },
+        {
+          "ar": "أبو زيد (فول ومعصوب) وعمو حمزة للأسماك — جدة والرياض",
+          "en": "Abo Zaid & Amo Hamza — Jeddah & Riyadh",
+          "mapQuery": "مطعم أبو زيد جدة"
+        }
+      ],
+      "mapQuery": "القرية النجدية الرياض"
+    },
+    {
+      "id": "sa-food-sweets-saadeddin-sanabel",
+      "pillar": "food_koshary",
+      "sub": "sweets_blaban",
+      "city": "riyadh",
+      "nameAr": "حلويات سعد الدين • سنابل السلام • الرفاعي • حلويات المهاوي",
+      "nameEn": "Saadeddin Pastry • Sanabel Al-Salam • Al Rifai • Al Mahawi Sweets",
+      "areaAr": "الرياض • جدة • الدمام والخبر • القصيم • جميع المناطق",
+      "areaEn": "Riyadh • Jeddah • Eastern • Qassim • Nationwide",
+      "descAr": "أشهر سلاسل الحلويات الشرقية والغربية والتمور المحشوة والشوكولاتة والمعمول في السعودية بانتشار واسع في كافة المدن.",
+      "descEn": "Saudi Arabia's top patisserie and oriental sweets chains for baklava, kunafa, maamoul, cakes, and gift chocolates.",
+      "specialtiesAr": [
+        "حلويات سعد الدين",
+        "سنابل السلام للمخبوزات والحلويات",
+        "كنافة وبقلاوة ومعمول",
+        "هدايا وشوكولاتة"
+      ],
+      "specialtiesEn": [
+        "Saadeddin Sweets",
+        "Sanabel Al-Salam",
+        "Kunafa & Maamoul",
+        "Luxury Gift Boxes"
+      ],
+      "hoursAr": "يومياً 8:00 ص – 12:00 منتصف الليل",
+      "hoursEn": "Daily 8:00 AM – 12:00 AM",
+      "phone": "920017070",
+      "branchesType": "multi",
+      "branches": [
+        {
+          "ar": "حلويات سعد الدين — الرياض وجدة والخبر والدمام",
+          "en": "Saadeddin Pastry — Nationwide",
+          "mapQuery": "حلويات سعد الدين الرياض"
+        },
+        {
+          "ar": "سنابل السلام — الرياض وجدة والشرقية والقصيم",
+          "en": "Sanabel Al-Salam — Nationwide",
+          "mapQuery": "سنابل السلام الرياض"
+        }
+      ],
+      "mapQuery": "حلويات سعد الدين الرياض"
+    },
+    {
+      "id": "sa-season-boulevard-city-world",
+      "pillar": "tourism_religion_parks",
+      "sub": "riyadh_season",
+      "city": "riyadh",
+      "nameAr": "موسم الرياض: بوليفارد سيتي (Boulevard City) وبوليفارد وورلد (Boulevard World)",
+      "nameEn": "Riyadh Season: Boulevard City & Boulevard World",
+      "areaAr": "حي حطين — شمال الرياض",
+      "areaEn": "Hittin District — North Riyadh",
+      "descAr": "أضخم منطقتين ترفيهيتين في موسم الرياض والشرق الأوسط: بوليفارد سيتي (النافورة الراقصة، المسارح، المطاعم العالمية، منطقة سكوير) وبوليفارد وورلد (بحيرة صناعية كبرى وأجنحة ثقافات العالم والتلفريك).",
+      "descEn": "Riyadh Season's two flagship mega-zones: Boulevard City (dancing fountain, theatres, global dining) and Boulevard World (cultural pavilions, mega lagoon & cable car).",
+      "specialtiesAr": [
+        "بوليفارد سيتي",
+        "بوليفارد وورلد وأجنحة العالم",
+        "مسارح وحفلات ومطاعم",
+        "موسم الرياض"
+      ],
+      "specialtiesEn": [
+        "Boulevard City",
+        "Boulevard World",
+        "Theatres & Dining",
+        "Riyadh Season"
+      ],
+      "hoursAr": "يومياً 4:00 م – 2:00 ص (مواعيد موسم الرياض والفعاليات المستمرة)",
+      "hoursEn": "Daily 4:00 PM – 2:00 AM",
+      "branchesType": "multi",
+      "branches": [
+        {
+          "ar": "بوليفارد سيتي (Boulevard City) — حي حطين، الرياض",
+          "en": "Boulevard City — Hittin, Riyadh",
+          "mapQuery": "Boulevard City Riyadh"
+        },
+        {
+          "ar": "بوليفارد وورلد (Boulevard World) — حي حطين، الرياض",
+          "en": "Boulevard World — Hittin, Riyadh",
+          "mapQuery": "Boulevard World Riyadh"
+        }
+      ],
+      "mapQuery": "Boulevard City Riyadh"
+    },
+    {
+      "id": "sa-season-wonder-arena-via-groves",
+      "pillar": "tourism_religion_parks",
+      "sub": "riyadh_season",
+      "city": "riyadh",
+      "nameAr": "موسم الرياض: وندر جاردن • المملكة أرينا • فيا رياض • ذي جروفز • السويدي بارك",
+      "nameEn": "Riyadh Season: Wonder Garden • Kingdom Arena • VIA Riyadh • The Groves • Suwaidi Park",
+      "areaAr": "شمال وغرب وجنوب الرياض",
+      "areaEn": "North, West & South Riyadh",
+      "descAr": "أبرز وجهات ومناطق موسم الرياض الترفيهية والرياضية والثقافية: مدينة الملاهي العملاقة «وندر جاردن»، «المملكة أرينا» للبطولات العالمية، «فيا رياض» الفاخرة، «ذي جروفز»، «حديقة السويدي» (ثقافات الشعوب مجاناً)، و«حديقة الحيوانات بالرياض».",
+      "descEn": "Top Riyadh Season zones: Wonder Garden amusement park, Kingdom Arena stadium, luxury VIA Riyadh, The Groves, Suwaidi Park cultural festival, and Riyadh Zoo.",
+      "specialtiesAr": [
+        "وندر جاردن (ملاهي عملاقة)",
+        "المملكة أرينا وذا فينيو",
+        "فيا رياض وذي جروفز",
+        "حديقة السويدي وحديقة الحيوانات"
+      ],
+      "specialtiesEn": [
+        "Wonder Garden",
+        "Kingdom Arena & The Venue",
+        "VIA Riyadh & The Groves",
+        "Suwaidi Park & Riyadh Zoo"
+      ],
+      "hoursAr": "4:00 م – 12:00 منتصف الليل (حسب جدول الفعاليات)",
+      "hoursEn": "4:00 PM – 12:00 AM (Seasonal Schedule)",
+      "branchesType": "multi",
+      "branches": [
+        {
+          "ar": "وندر جاردن (Wonder Garden) — الرياض",
+          "en": "Wonder Garden — Riyadh",
+          "mapQuery": "Wonder Garden Riyadh"
+        },
+        {
+          "ar": "المملكة أرينا (Kingdom Arena) وذا فينيو — حطين، الرياض",
+          "en": "Kingdom Arena — Riyadh",
+          "mapQuery": "Kingdom Arena Riyadh"
+        },
+        {
+          "ar": "فيا رياض (VIA Riyadh) — حي الهدا، الرياض",
+          "en": "VIA Riyadh Luxury Mall & Cinema",
+          "mapQuery": "VIA Riyadh"
+        },
+        {
+          "ar": "حديقة السويدي (Suwaidi Park) — جنوب الرياض",
+          "en": "Al Suwaidi Park — Riyadh",
+          "mapQuery": "حديقة السويدي الرياض"
+        },
+        {
+          "ar": "حديقة الحيوانات بالرياض (Riyadh Zoo) — الملز",
+          "en": "Riyadh Zoo — Al Malaz",
+          "mapQuery": "حديقة الحيوانات بالرياض"
+        }
+      ],
+      "mapQuery": "Kingdom Arena Riyadh"
+    },
+    {
+      "id": "sa-hotels-riyadh",
+      "pillar": "tourism_religion_parks",
+      "sub": "hotels",
+      "city": "riyadh",
+      "nameAr": "أشهر فنادق الرياض الفاخرة (الريتز كارلتون • فورسيزونز المملكة • الفيصلية • سانت ريجيس • هيلتون)",
+      "nameEn": "Top Luxury Hotels in Riyadh (Ritz-Carlton • Four Seasons • Al Faisaliah • St. Regis • Hilton)",
+      "areaAr": "الهدا • العليا • طريق الملك فهد • غرناطة • المدينة الرقمية، الرياض",
+      "areaEn": "Al Hada • Olaya • King Fahd Rd • Granada • Digital City, Riyadh",
+      "descAr": "دليل أفخم وأشهر فنادق العاصمة الرياض للإقامة الفاخرة والأعمال والمؤتمرات: الريتز كارلتون، فورسيزونز برج المملكة، ماندارين أورينتال الفيصلية، سانت ريجيس فيا رياض، فيرمونت، هيلتون الرياض، وجي دبليو ماريوت.",
+      "descEn": "Riyadh's most prestigious 5-star hotels for luxury hospitality and business: The Ritz-Carlton, Four Seasons Kingdom Centre, Mandarin Oriental Al Faisaliah, St. Regis, Fairmont, and Hilton.",
+      "specialtiesAr": [
+        "الريتز كارلتون الرياض",
+        "فورسيزونز والفيصلية",
+        "سانت ريجيس وفيرمونت",
+        "هيلتون وجي دبليو ماريوت"
+      ],
+      "specialtiesEn": [
+        "Ritz-Carlton Riyadh",
+        "Four Seasons & Al Faisaliah",
+        "St. Regis & Fairmont",
+        "Hilton & JW Marriott"
+      ],
+      "hoursAr": "استقبال وخدمة فندقية 24 ساعة",
+      "hoursEn": "24/7 Reception & Concierge",
+      "branchesType": "multi",
+      "branches": [
+        {
+          "ar": "فندق الريتز كارلتون (The Ritz-Carlton) — طريق مكة، الرياض",
+          "en": "The Ritz-Carlton — Riyadh",
+          "mapQuery": "The Ritz-Carlton Riyadh"
+        },
+        {
+          "ar": "فورسيزونز الرياض — برج المملكة، العليا",
+          "en": "Four Seasons Hotel — Kingdom Centre, Riyadh",
+          "mapQuery": "Four Seasons Hotel Riyadh"
+        },
+        {
+          "ar": "ماندارين أورينتال الفيصلية — العليا، الرياض",
+          "en": "Mandarin Oriental Al Faisaliah — Riyadh",
+          "mapQuery": "Mandarin Oriental Al Faisaliah Riyadh"
+        },
+        {
+          "ar": "فندق سانت ريجيس (فيا رياض) وفيرمونت وهيلتون الرياض",
+          "en": "St. Regis, Fairmont & Hilton Riyadh",
+          "mapQuery": "The St. Regis Riyadh"
+        }
+      ],
+      "mapQuery": "The Ritz-Carlton Riyadh"
+    },
+    {
+      "id": "sa-hotels-jeddah",
+      "pillar": "tourism_religion_parks",
+      "sub": "hotels",
+      "city": "jeddah",
+      "nameAr": "أشهر فنادق جدة الفاخرة (الريتز كارلتون • شانغريلا • قصر الشرق • هيلتون • روزوود • بارك حياة)",
+      "nameEn": "Top Luxury Hotels in Jeddah (Ritz-Carlton • Shangri-La • Qasr Al Sharq • Hilton • Rosewood)",
+      "areaAr": "كورنيش جدة • الحمراء • الشاطئ، جدة",
+      "areaEn": "Jeddah Corniche • Al Hamra • Ash Shati, Jeddah",
+      "descAr": "أفخم فنادق ومنتجعات عروس البحر الأحمر المطلة على كورنيش جدة ونافورة الملك فهد: الريتز كارلتون جدة، شانغريلا، والدورف أستوريا قصر الشرق، هيلتون جدة، روزوود، بارك حياة، وسوفيتيل الكورنيش.",
+      "descEn": "Jeddah's iconic Red Sea waterfront 5-star hotels: Ritz-Carlton, Shangri-La, Waldorf Astoria Qasr Al Sharq, Hilton, Rosewood, and Park Hyatt.",
+      "specialtiesAr": [
+        "الريتز كارلتون وشانغريلا جدة",
+        "والدورف أستوريا قصر الشرق",
+        "هيلتون وروزوود وبارك حياة",
+        "إطلالات البحر الأحمر"
+      ],
+      "specialtiesEn": [
+        "Ritz-Carlton & Shangri-La",
+        "Waldorf Astoria Qasr Al Sharq",
+        "Hilton, Rosewood & Park Hyatt",
+        "Red Sea Views"
+      ],
+      "hoursAr": "استقبال وخدمة فندقية 24 ساعة",
+      "hoursEn": "24/7 Reception & Concierge",
+      "branchesType": "multi",
+      "branches": [
+        {
+          "ar": "الريتز كارلتون جدة — حي الحمراء، الكورنيش",
+          "en": "The Ritz-Carlton — Jeddah",
+          "mapQuery": "The Ritz-Carlton Jeddah"
+        },
+        {
+          "ar": "فندق شانغريلا جدة (Shangri-La) — كورنيش جدة",
+          "en": "Shangri-La Jeddah",
+          "mapQuery": "Shangri-La Jeddah"
+        },
+        {
+          "ar": "والدورف أستوريا قصر الشرق وهيلتون جدة — حي الشاطئ",
+          "en": "Qasr Al Sharq & Hilton Jeddah",
+          "mapQuery": "Jeddah Hilton Hotel"
+        },
+        {
+          "ar": "فندق روزوود وبارك حياة وسوفيتيل — كورنيش جدة",
+          "en": "Rosewood, Park Hyatt & Sofitel Jeddah",
+          "mapQuery": "Park Hyatt Jeddah"
+        }
+      ],
+      "mapQuery": "Shangri-La Jeddah"
+    },
+    {
+      "id": "sa-hotels-makkah-madinah",
+      "pillar": "tourism_religion_parks",
+      "sub": "hotels",
+      "city": "makkah_madinah",
+      "nameAr": "أشهر فنادق مكة المكرمة والمدينة المنورة (أبراج الساعة • جبل عمر • المنطقة المركزية)",
+      "nameEn": "Top Hotels in Makkah & Madinah (Clock Tower • Jabal Omar • Central Haram Area)",
+      "areaAr": "مقابل المسجد الحرام (مكة) • مقابل المسجد النبوي الشريف (المدينة)",
+      "areaEn": "Facing Al-Masjid Al-Haram (Makkah) • Facing Prophet's Mosque (Madinah)",
+      "descAr": "أشهر فنادق الحرمين الشريفين للمعتمرين والحجاج والزوار: فيرمونت ساعة مكة، رافلز، سويس أوتيل، كونراد وهيلتون جبل عمر في مكة؛ وأوبروي، دار التقوى إنتركونتيننتال، بولمان زمزم، وأنوار المدينة موفنبيك بالمدينة.",
+      "descEn": "Premier hotels steps from the Two Holy Mosques: Fairmont Makkah Clock Tower, Raffles, Swissotel, Conrad Jabal Omar; Oberoi, Dar Al Taqwa, Pullman Zamzam, and Movenpick Madinah.",
+      "specialtiesAr": [
+        "فيرمونت ورافلز وسويس أوتيل مكة",
+        "كونراد وهيلتون جبل عمر",
+        "أوبروي ودار التقوى المدينة",
+        "إطلالة مباشرة على الحرمين"
+      ],
+      "specialtiesEn": [
+        "Fairmont, Raffles & Swissotel Makkah",
+        "Conrad & Hilton Jabal Omar",
+        "Oberoi & Dar Al Taqwa Madinah",
+        "Haram Direct Views"
+      ],
+      "hoursAr": "استقبال وخدمة ضيوف الرحمن 24 ساعة",
+      "hoursEn": "24/7 Hospitality",
+      "branchesType": "multi",
+      "branches": [
+        {
+          "ar": "فندق ساعة مكة فيرمونت ورافلز وسويس أوتيل — أبراج البيت",
+          "en": "Fairmont, Raffles & Swissotel Makkah",
+          "mapQuery": "Makkah Clock Royal Tower Fairmont"
+        },
+        {
+          "ar": "كونراد وهيلتون وحياة ريجنسي — جبل عمر، مكة",
+          "en": "Conrad & Hilton Jabal Omar Makkah",
+          "mapQuery": "Conrad Jabal Omar Makkah"
+        },
+        {
+          "ar": "أوبروي المدينة ودار التقوى إنتركونتيننتال — المسجد النبوي",
+          "en": "The Oberoi & Dar Al Taqwa — Madinah",
+          "mapQuery": "The Oberoi Madinah"
+        },
+        {
+          "ar": "أنوار المدينة موفنبيك وبولمان زمزم — المدينة المنورة",
+          "en": "Anwar Al Madinah Movenpick & Pullman",
+          "mapQuery": "Anwar Al Madinah Movenpick"
+        }
+      ],
+      "mapQuery": "Makkah Clock Royal Tower Fairmont"
+    },
+    {
+      "id": "sa-hotels-eastern-alula-taif",
+      "pillar": "tourism_religion_parks",
+      "sub": "hotels",
+      "city": "eastern",
+      "nameAr": "أشهر فنادق الشرقية والعُلا والطائف وأبها (كمبينسكي • سوفيتيل • موفنبيك • هابيتاس العلا)",
+      "nameEn": "Top Hotels in Eastern Province, AlUla, Taif & Abha",
+      "areaAr": "الخبر والدمام • العُلا • الطائف • أبها",
+      "areaEn": "Khobar & Dammam • AlUla • Taif • Abha",
+      "descAr": "أفضل الفنادق والمنتجعات في المنطقة الشرقية والوجهات السياحية السعودية: كمبينسكي العثمان وسوفيتيل وموفنبيك الخبر، شيراتون الدمام، منتجعات هابيتاس وبانيان تري العُلا، وإنتركونتيننتال الطائف.",
+      "descEn": "Leading hotels across Eastern Province and Saudi highland/desert destinations: Kempinski Al Othman, Sofitel & Movenpick Khobar, Habitas & Banyan Tree AlUla, and InterContinental Taif.",
+      "specialtiesAr": [
+        "كمبينسكي وسوفيتيل الخبر",
+        "شيراتون الدمام",
+        "هابيتاس وبانيان تري العلا",
+        "إنتركونتيننتال الطائف"
+      ],
+      "specialtiesEn": [
+        "Kempinski & Sofitel Khobar",
+        "Sheraton Dammam",
+        "Habitas & Banyan Tree AlUla",
+        "InterContinental Taif"
+      ],
+      "hoursAr": "استقبال 24 ساعة",
+      "hoursEn": "24/7 Reception",
+      "branchesType": "multi",
+      "branches": [
+        {
+          "ar": "كمبينسكي العثمان وسوفيتيل وموفنبيك — الخبر",
+          "en": "Kempinski, Sofitel & Movenpick Khobar",
+          "mapQuery": "Kempinski Al Othman Hotel Al Khobar"
+        },
+        {
+          "ar": "فندق شيراتون الدمام — الدمام",
+          "en": "Sheraton Dammam Hotel",
+          "mapQuery": "Sheraton Dammam Hotel"
+        },
+        {
+          "ar": "منتجع هابيتاس وبانيان تري — العُلا",
+          "en": "Habitas & Banyan Tree — AlUla",
+          "mapQuery": "Banyan Tree AlUla"
+        },
+        {
+          "ar": "إنتركونتيننتال الطائف ومنتجعات السودة أبها",
+          "en": "InterContinental Taif & Abha Resorts",
+          "mapQuery": "InterContinental Taif"
+        }
+      ],
+      "mapQuery": "Kempinski Al Othman Hotel Al Khobar"
+    },
+    {
+      "id": "sa-tour-riyadh-landmarks",
+      "pillar": "tourism_religion_parks",
+      "sub": "landmarks",
+      "city": "riyadh",
+      "nameAr": "أشهر معالم الرياض السياحية (برج المملكة • الفيصلية • قصر المصمك • المتحف الوطني • حافة العالم)",
+      "nameEn": "Riyadh Top Landmarks (Kingdom Centre • Al Faisaliah • Masmak • National Museum • Edge of the World)",
+      "areaAr": "العليا • الديرة • المربع • شمال غرب الرياض",
+      "areaEn": "Olaya • Al Dirah • Al Murabba • NW Riyadh",
+      "descAr": "أبرز المعالم السياحية والتاريخية في الرياض: جسر المشاهدة ببرج المملكة، برج الفيصلية، قصر المصمك التاريخي، المتحف الوطني السعودي، وجهة حافة العالم الجبلية الساحرة (Edge of the World).",
+      "descEn": "Must-see Riyadh sights: Kingdom Centre Sky Bridge, Al Faisaliah Tower, historic Masmak Fortress, National Museum, and the dramatic Edge of the World cliffs.",
+      "specialtiesAr": [
+        "جسر المشاهدة برج المملكة",
+        "قصر المصمك التاريخي",
+        "المتحف الوطني السعودي",
+        "حافة العالم (Edge of the World)"
+      ],
+      "specialtiesEn": [
+        "Kingdom Sky Bridge",
+        "Masmak Fortress",
+        "National Museum",
+        "Edge of the World"
+      ],
+      "hoursAr": "يومياً 9:00 ص – 11:00 م (المصمك والمتحف حتى 8:00 م)",
+      "hoursEn": "Daily 9:00 AM – 11:00 PM",
+      "branchesType": "multi",
+      "branches": [
+        {
+          "ar": "برج المملكة وجسر المشاهدة (Sky Bridge) — العليا، الرياض",
+          "en": "Kingdom Centre Sky Bridge — Riyadh",
+          "mapQuery": "Kingdom Centre Tower Riyadh"
+        },
+        {
+          "ar": "قصر المصمك التاريخي — حي الديرة، الرياض",
+          "en": "Al Masmak Palace Museum — Riyadh",
+          "mapQuery": "قصر المصمك التاريخي الرياض"
+        },
+        {
+          "ar": "المتحف الوطني السعودي — المربع، الرياض",
+          "en": "National Museum of Saudi Arabia — Riyadh",
+          "mapQuery": "المتحف الوطني السعودي الرياض"
+        },
+        {
+          "ar": "حافة العالم (Edge of the World) — شمال غرب الرياض",
+          "en": "Edge of the World — Riyadh",
+          "mapQuery": "Edge of the World Riyadh"
+        }
+      ],
+      "mapQuery": "Kingdom Centre Tower Riyadh"
+    },
+    {
+      "id": "sa-tour-jeddah-eastern-abha-taif",
+      "pillar": "tourism_religion_parks",
+      "sub": "landmarks",
+      "city": "north_south",
+      "nameAr": "معالم جدة والشرقية وعسير والطائف (جدة البلد • نافورة الملك فهد • إثراء • السودة • الهدا)",
+      "nameEn": "Jeddah, Eastern, Abha & Taif Landmarks (Al-Balad • King Fahd Fountain • Ithra • Al-Soudah • Al-Hada)",
+      "areaAr": "جدة • الظهران • أبها وعسير • الطائف",
+      "areaEn": "Jeddah • Dhahran • Abha/Asir • Taif",
+      "descAr": "أجمل الوجهات السياحية في مناطق المملكة: جدة التاريخية (البلد — تراث عالمي) ونافورة الملك فهد، مركز الملك عبدالعزيز الثقافي العالمي (إثراء) بالظهران، منتزه السودة وقرية رجال ألمع بأبها، وتلفريك الهدا والشفا بالطائف.",
+      "descEn": "Iconic regional Saudi attractions: UNESCO Al-Balad & King Fahd Fountain in Jeddah, Ithra Cultural Center in Dhahran, Al-Soudah & Rijal Almaa in Asir, and Al-Hada cable car in Taif.",
+      "specialtiesAr": [
+        "جدة التاريخية (البلد)",
+        "مركز إثراء الثقافي بالظهران",
+        "السودة ورجال ألمع بأبها",
+        "تلفريك الهدا والشفا بالطائف"
+      ],
+      "specialtiesEn": [
+        "UNESCO Al-Balad Jeddah",
+        "Ithra Center Dhahran",
+        "Al-Soudah & Rijal Almaa Abha",
+        "Al-Hada & Al-Shafa Taif"
+      ],
+      "hoursAr": "مفتوح يومياً (إثراء مغلق الأحد)",
+      "hoursEn": "Open Daily (Ithra closed Sundays)",
+      "branchesType": "multi",
+      "branches": [
+        {
+          "ar": "جدة التاريخية (البلد) ونافورة الملك فهد — جدة",
+          "en": "Historic Jeddah (Al-Balad) & Fountain",
+          "mapQuery": "جدة التاريخية البلد"
+        },
+        {
+          "ar": "مركز الملك عبدالعزيز الثقافي العالمي (إثراء) — الظهران",
+          "en": "Ithra Cultural Center — Dhahran",
+          "mapQuery": "مركز إثراء الظهران"
+        },
+        {
+          "ar": "منتزه السودة وقرية رجال ألمع — أبها، عسير",
+          "en": "Al-Soudah & Rijal Almaa — Abha",
+          "mapQuery": "منتزه السودة أبها"
+        },
+        {
+          "ar": "تلفريك الهدا والشفا ومزارع الورد — الطائف",
+          "en": "Al-Hada Cable Car & Al-Shafa — Taif",
+          "mapQuery": "تلفريك الهدا الطائف"
+        }
+      ],
+      "mapQuery": "مركز إثراء الظهران السعودية"
+    },
+    {
+      "id": "sa-malls-riyadh-eastern-jeddah-expanded",
+      "pillar": "malls_markets",
+      "sub": "malls",
+      "city": "riyadh",
+      "nameAr": "أشهر المولات الكبرى بالسعودية (النخيل • بانوراما • غرناطة • الظهران • الراشد • السلام • واجهة روشن)",
+      "nameEn": "Major Saudi Malls (Al Nakheel • Panorama • Granada • Dhahran • Al Rashid • Al Salam • Roshn Front)",
+      "areaAr": "الرياض • جدة • الخبر والظهران والدمام",
+      "areaEn": "Riyadh • Jeddah • Khobar, Dhahran & Dammam",
+      "descAr": "توسعة شاملة لأكبر المولات والواجهات التجارية العصرية في المملكة: النخيل مول، بانوراما، غرناطة، سوليتير، واجهة روشن ويو ووك بالرياض؛ السلام وعزيز والياسمين مول بجدة؛ والظهران مول والراشد مول بالشرقية.",
+      "descEn": "Major lifestyle and shopping malls across Riyadh, Jeddah, and the Eastern Province featuring global fashion, cinemas, and outdoor promenades.",
+      "specialtiesAr": [
+        "النخيل وبانوراما وغرناطة وسوليتير",
+        "واجهة روشن ويو ووك (الرياض)",
+        "الظهران مول والراشد مول (الشرقية)",
+        "السلام وعزيز والياسمين مول (جدة)"
+      ],
+      "specialtiesEn": [
+        "Nakheel, Panorama & Granada",
+        "Roshn Front & U Walk",
+        "Dhahran & Al Rashid Malls",
+        "Al Salam & Aziz Mall Jeddah"
+      ],
+      "hoursAr": "يومياً 9:30 ص – 11:30 م (الجمعة من 1:30 ظ)",
+      "hoursEn": "Daily 9:30 AM – 11:30 PM (Fri from 1:30 PM)",
+      "branchesType": "multi",
+      "branches": [
+        {
+          "ar": "النخيل مول وغرناطة مول وواجهة روشن — الرياض",
+          "en": "Al Nakheel, Granada & Roshn Front — Riyadh",
+          "mapQuery": "النخيل مول الرياض"
+        },
+        {
+          "ar": "بانوراما مول وحياة مول ويو ووك (U Walk) — الرياض",
+          "en": "Panorama, Hayat Mall & U Walk — Riyadh",
+          "mapQuery": "بانوراما مول الرياض"
+        },
+        {
+          "ar": "الظهران مول والراشد مول والنخيل مول — الشرقية",
+          "en": "Dhahran Mall & Al Rashid Mall — Eastern",
+          "mapQuery": "الظهران مول الظهران"
+        },
+        {
+          "ar": "السلام مول وعزيز مول والياسمين مول — جدة",
+          "en": "Al Salam, Aziz & Al Yasmin Malls — Jeddah",
+          "mapQuery": "السلام مول جدة"
+        }
+      ],
+      "mapQuery": "النخيل مول الرياض"
+    },
+    {
+      "id": "sa-stores-ikea-saco-alsaif-oud",
+      "pillar": "malls_markets",
+      "sub": "brands_fashion",
+      "city": "riyadh",
+      "nameAr": "المتاجر الكبرى والبراندات بالسعودية (إيكيا • ساكو • السيف غاليري • قصر الأواني • العربية والماجد للعود)",
+      "nameEn": "Saudi Megastores & Top Brands (IKEA • SACO • Alsaif Gallery • Qasr Al Awani • Arabian & Al Majed Oud)",
+      "areaAr": "الرياض • جدة • الظهران • مكة • القصيم • أبها",
+      "areaEn": "Riyadh • Jeddah • Dhahran • Makkah • Qassim • Abha",
+      "descAr": "أشهر المتاجر الكبرى للأثاث ومستلزمات المنزل والأواني والعطور والعود في السعودية: إيكيا (IKEA)، ساكو (SACO)، السيف غاليري، قصر الأواني، سنتربوينت، العربية للعود، الماجد للعود، وعبد الصمد القرشي.",
+      "descEn": "Saudi Arabia's largest home, furniture, kitchenware, and Arabian fragrance retail chains nationwide.",
+      "specialtiesAr": [
+        "إيكيا (IKEA) وساكو (SACO)",
+        "السيف غاليري وقصر الأواني",
+        "العربية والماجد وعبد الصمد القرشي",
+        "سنتربوينت وهوم بوكس"
+      ],
+      "specialtiesEn": [
+        "IKEA & SACO",
+        "Alsaif Gallery & Qasr Al Awani",
+        "Arabian, Al Majed & ASQ Oud",
+        "Centrepoint & Home Box"
+      ],
+      "hoursAr": "يومياً 9:30 ص – 11:30 م",
+      "hoursEn": "Daily 9:30 AM – 11:30 PM",
+      "branchesType": "multi",
+      "branches": [
+        {
+          "ar": "إيكيا السعودية (IKEA) — الرياض وجدة والظهران",
+          "en": "IKEA Saudi Arabia",
+          "mapQuery": "IKEA Riyadh Saudi Arabia"
+        },
+        {
+          "ar": "ساكو (SACO) — فروع المملكة",
+          "en": "SACO Hardware — KSA",
+          "mapQuery": "ساكو الرياض"
+        },
+        {
+          "ar": "السيف غاليري وقصر الأواني — جميع المدن",
+          "en": "Alsaif Gallery & Qasr Al Awani",
+          "mapQuery": "السيف غاليري الرياض"
+        },
+        {
+          "ar": "العربية للعود والماجد للعود وعبد الصمد القرشي",
+          "en": "Arabian Oud, Al Majed & ASQ",
+          "mapQuery": "الماجد للعود الرياض"
+        }
+      ],
+      "mapQuery": "IKEA Riyadh Saudi Arabia"
+    },
+    {
+      "id": "sa-wh-food-riyadh-jeddah-dammam-qassim",
+      "pillar": "wholesale_factories",
+      "sub": "grains_food",
+      "city": "riyadh",
+      "nameAr": "كبار تجار الجملة وأسواق الجملة المركزية بالسعودية (العزيزية • عتيقة • السلي • الخاسكية • الدمام • بريدة)",
+      "nameEn": "Saudi Major Wholesale Traders & Central Markets (Al-Aziziyah • Utaiqah • Al-Sulay • Al-Khaskiyah • Dammam • Buraidah)",
+      "areaAr": "الرياض (العزيزية/عتيقة/السلي/المعيقلية) • جدة (الخاسكية/الصواريخ/الحلقة) • الدمام • بريدة",
+      "areaEn": "Riyadh • Jeddah • Dammam • Buraidah (Qassim)",
+      "descAr": "دليل شامل لأهم مناطق وتجمعات تجار الجملة في مدن السعودية للمواد الغذائية والخضار والفاكهة والتمور والأقمشة والعطور والأواني والحلويات بأسعار الجملة المباشرة للتجار والعائلات.",
+      "descEn": "Comprehensive directory of Saudi Arabia's primary wholesale districts for bulk groceries, produce, dates, textiles, perfumes, and homeware.",
+      "specialtiesAr": [
+        "سوق العزيزية وعتيقة والسلي (الرياض)",
+        "سوق الخاسكية وباب مكة والحلقة (جدة)",
+        "سوق الجملة المركزي وسيهات (الدمام)",
+        "مدينة التمور ببريدة (القصيم)"
+      ],
+      "specialtiesEn": [
+        "Al-Aziziyah & Al-Sulay (Riyadh)",
+        "Al-Khaskiyah & Bab Makkah (Jeddah)",
+        "Dammam Central Wholesale",
+        "Buraidah Dates City (Qassim)"
+      ],
+      "hoursAr": "أسواق الخضار والجملة 4:00 ص – 10:00 م (المحلات 9:00 ص – 10:30 م)",
+      "hoursEn": "Produce 4 AM – 10 PM (Wholesale Shops 9 AM – 10:30 PM)",
+      "branchesType": "multi",
+      "branches": [
+        {
+          "ar": "سوق العزيزية للجملة وسوق عتيقة المركزي ومستودعات السلي — الرياض",
+          "en": "Al-Aziziyah, Utaiqah & Al-Sulay Wholesale — Riyadh",
+          "mapQuery": "سوق العزيزية للجملة الرياض"
+        },
+        {
+          "ar": "سوق الخاسكية وباب مكة وحلقة الخضار المركزية — جدة",
+          "en": "Al-Khaskiyah, Bab Makkah & Central Market — Jeddah",
+          "mapQuery": "سوق الخاسكية جدة"
+        },
+        {
+          "ar": "سوق الخضار والفواكه المركزي وتجار الجملة — الدمام والخبر",
+          "en": "Dammam Central Wholesale Market",
+          "mapQuery": "سوق الخضار المركزي الدمام"
+        },
+        {
+          "ar": "مدينة التمور وسوق الجملة — بريدة، القصيم",
+          "en": "Buraidah Dates City — Qassim",
+          "mapQuery": "مدينة التمور بريدة القصيم"
+        }
+      ],
+      "mapQuery": "سوق العزيزية للجملة الرياض"
+    },
+    {
+      "id": "sa-gov-embassies-arab-riyadh",
+      "pillar": "government",
+      "sub": "embassies",
+      "city": "riyadh",
+      "nameAr": "السفارات العربية بحي السفارات بالرياض (مصر • الإمارات • الأردن • الكويت • قطر • البحرين • المغرب • السودان)",
+      "nameEn": "Arab Embassies in Diplomatic Quarter, Riyadh (Egypt • UAE • Jordan • Kuwait • Qatar • Bahrain • Morocco • Sudan)",
+      "areaAr": "حي السفارات (Diplomatic Quarter) — غرب الرياض",
+      "areaEn": "Diplomatic Quarter (Al Safarat) — West Riyadh",
+      "descAr": "دليل مواقع وعناوين السفارات العربية المعتمدة في حي السفارات بالرياض لإصدار وتجديد الجوازات، التصديقات القنصلية، التوكيلات، وخدمات الجاليات مع اللوكيشن المباشر على خرائط جوجل.",
+      "descEn": "Official locations of Arab embassies in Riyadh's Diplomatic Quarter for passport renewals, attestations, and consular services.",
+      "specialtiesAr": [
+        "السفارة المصرية بالرياض",
+        "سفارات دول الخليج والأردن",
+        "سفارات المغرب وتونس والسودان ولبنان",
+        "حي السفارات بالرياض"
+      ],
+      "specialtiesEn": [
+        "Egyptian Embassy Riyadh",
+        "GCC & Jordan Embassies",
+        "Maghreb, Sudan & Lebanon",
+        "Diplomatic Quarter"
+      ],
+      "hoursAr": "الأحد – الخميس 8:00 ص – 2:30 م (يُنصح بالحجز المسبق)",
+      "hoursEn": "Sun – Thu 8:00 AM – 2:30 PM (Appointment recommended)",
+      "branchesType": "multi",
+      "branches": [
+        {
+          "ar": "سفارة جمهورية مصر العربية — حي السفارات، الرياض",
+          "en": "Embassy of Egypt — Diplomatic Quarter, Riyadh",
+          "mapQuery": "سفارة جمهورية مصر العربية حي السفارات الرياض"
+        },
+        {
+          "ar": "سفارة الإمارات العربية المتحدة — حي السفارات، الرياض",
+          "en": "Embassy of the UAE — Riyadh",
+          "mapQuery": "سفارة الإمارات العربية المتحدة الرياض"
+        },
+        {
+          "ar": "السفارة الأردنية والسفارة الكويتية — حي السفارات، الرياض",
+          "en": "Embassies of Jordan & Kuwait — Riyadh",
+          "mapQuery": "السفارة الأردنية حي السفارات الرياض"
+        },
+        {
+          "ar": "سفارات قطر والبحرين وعمان — حي السفارات، الرياض",
+          "en": "Embassies of Qatar, Bahrain & Oman — Riyadh",
+          "mapQuery": "سفارة دولة قطر حي السفارات الرياض"
+        },
+        {
+          "ar": "سفارات المغرب وتونس والسودان ولبنان — حي السفارات، الرياض",
+          "en": "Embassies of Morocco, Tunisia, Sudan & Lebanon",
+          "mapQuery": "سفارة المملكة المغربية حي السفارات الرياض"
+        }
+      ],
+      "mapQuery": "حي السفارات الرياض السعودية",
+      "docsGuide": {
+        "ar": [
+          "الدخول إلى حي السفارات متاح عبر البوابات الرسمية؛ أحضر الهوية الوطنية أو الإقامة أو جواز السفر.",
+          "معظم المعاملات القنصلية (تجديد جواز، توكيل، تصديق) تتطلب حجز موعد إلكتروني مسبق عبر موقع السفارة."
+        ],
+        "en": [
+          "Bring your original Iqama, National ID, or passport for Diplomatic Quarter entry.",
+          "Most consular services require an online appointment through the respective embassy portal."
+        ]
+      }
+    },
+    {
+      "id": "sa-gov-embassies-intl-riyadh",
+      "pillar": "government",
+      "sub": "embassies",
+      "city": "riyadh",
+      "nameAr": "السفارات العالمية بحي السفارات بالرياض (أمريكا • بريطانيا • فرنسا • ألمانيا • تركيا • الهند • باكستان • الفلبين)",
+      "nameEn": "International Embassies in Riyadh (USA • UK • France • Germany • Turkey • India • Pakistan • Philippines)",
+      "areaAr": "حي السفارات (Diplomatic Quarter) — الرياض",
+      "areaEn": "Diplomatic Quarter — Riyadh",
+      "descAr": "عناوين ومواقع أبرز السفارات الأوروبية والأمريكية والآسيوية في حي السفارات بالرياض للتأشيرات والخدمات القنصلية وخدمات المواطنين والمقيمين.",
+      "descEn": "Direct Google Maps locations of major international embassies in Riyadh's Diplomatic Quarter for visas and citizen services.",
+      "specialtiesAr": [
+        "السفارة الأمريكية والبريطانية",
+        "السفارة الفرنسية والألمانية والتركية",
+        "السفارة الهندية والباكستانية",
+        "السفارة الفلبينية والإندونيسية"
+      ],
+      "specialtiesEn": [
+        "US & UK Embassies",
+        "France, Germany & Turkey",
+        "India & Pakistan",
+        "Philippines & Indonesia"
+      ],
+      "hoursAr": "الأحد – الخميس 8:00 ص – 3:00 م (بموعد مسبق)",
+      "hoursEn": "Sun – Thu 8:00 AM – 3:00 PM (By Appointment)",
+      "branchesType": "multi",
+      "branches": [
+        {
+          "ar": "السفارة الأمريكية — حي السفارات، الرياض",
+          "en": "U.S. Embassy — Diplomatic Quarter, Riyadh",
+          "mapQuery": "US Embassy Riyadh Diplomatic Quarter"
+        },
+        {
+          "ar": "السفارة البريطانية والفرنسية والألمانية — حي السفارات، الرياض",
+          "en": "UK, French & German Embassies — Riyadh",
+          "mapQuery": "British Embassy Riyadh"
+        },
+        {
+          "ar": "السفارة التركية — حي السفارات، الرياض",
+          "en": "Turkish Embassy — Riyadh",
+          "mapQuery": "Turkish Embassy Riyadh"
+        },
+        {
+          "ar": "السفارة الهندية والباكستانية والفلبينية والإندونيسية — الرياض",
+          "en": "India, Pakistan, Philippines & Indonesia Embassies",
+          "mapQuery": "Embassy of India Riyadh"
+        }
+      ],
+      "mapQuery": "US Embassy Riyadh Diplomatic Quarter"
+    },
+    {
+      "id": "sa-gov-consulates-jeddah-eastern",
+      "pillar": "government",
+      "sub": "embassies",
+      "city": "jeddah",
+      "nameAr": "القنصليات العامة في جدة والظهران (القنصلية المصرية • الأمريكية • البريطانية • الإماراتية • الأردنية • الآسيوية)",
+      "nameEn": "Consulates General in Jeddah & Dhahran (Egypt • USA • UK • UAE • Jordan • Asian Consulates)",
+      "areaAr": "جدة (الروضة • المحمدية • الحمراء • الأندلس) • الظهران (الشرقية)",
+      "areaEn": "Jeddah (Al Rawdah • Al Mohammadiyah • Al Hamra) • Dhahran (Eastern)",
+      "descAr": "دليل أهم القنصليات العامة في جدة (المنطقة الغربية) والظهران (المنطقة الشرقية) مع العناوين واللوكيشن المباشر على خرائط جوجل لتسهيل المعاملات القنصلية دون السفر للرياض.",
+      "descEn": "Major Consulates General in Jeddah and Dhahran serving Western and Eastern Province residents and visitors.",
+      "specialtiesAr": [
+        "القنصلية المصرية العامة بجدة",
+        "القنصلية الأمريكية بجدة والظهران",
+        "القنصلية البريطانية والإماراتية والأردنية",
+        "قنصليات الهند وباكستان والفلبين وإندونيسيا وتركيا"
+      ],
+      "specialtiesEn": [
+        "Egyptian Consulate Jeddah",
+        "US Consulates Jeddah & Dhahran",
+        "UK, UAE & Jordan Consulates",
+        "India, Pakistan, Philippines & Turkey"
+      ],
+      "hoursAr": "الأحد – الخميس 8:00 ص – 2:30 م",
+      "hoursEn": "Sun – Thu 8:00 AM – 2:30 PM",
+      "branchesType": "multi",
+      "branches": [
+        {
+          "ar": "القنصلية العامة لجمهورية مصر العربية — حي الروضة، جدة",
+          "en": "Consulate General of Egypt — Al Rawdah, Jeddah",
+          "mapQuery": "القنصلية المصرية العامة جدة"
+        },
+        {
+          "ar": "القنصلية الأمريكية العامة — حي المحمدية (جدة) والظهران (الشرقية)",
+          "en": "U.S. Consulate General — Jeddah & Dhahran",
+          "mapQuery": "US Consulate General Jeddah"
+        },
+        {
+          "ar": "القنصليات البريطانية والإماراتية والأردنية والتركية — جدة",
+          "en": "UK, UAE, Jordan & Turkey Consulates — Jeddah",
+          "mapQuery": "British Consulate General Jeddah"
+        },
+        {
+          "ar": "قنصليات الهند وباكستان والفلبين وإندونيسيا — جدة",
+          "en": "India, Pakistan, Philippines & Indonesia Consulates — Jeddah",
+          "mapQuery": "Consulate General of India Jeddah"
+        }
+      ],
+      "mapQuery": "القنصلية المصرية العامة جدة"
     }
   ]
 };
