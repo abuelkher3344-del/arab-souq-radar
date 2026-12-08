@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>دليل الأسواق والعروض العربي — Arab Souq &amp; Deals Radar</title>
+  <meta name="description" content="المنصة العربية فائقة السرعة للأسواق والمولات والهايبر ماركت والحراجات والمصانع والجملة والمطاعم وأشهر الكشري والمعالم والمصالح الحكومية في مصر والسعودية والإمارات — أونلاين وأوفلاين.">
+  <meta name="theme-color" content="#0d6b63">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="./assets/logo.svg">
+  <link rel="icon" type="image/png" sizes="192x192" href="./assets/icon-192.png">
+  <link rel="apple-touch-icon" sizes="192x192" href="./assets/icon-192.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="دليل الأسواق والعروض العربي — Arab Souq & Deals Radar">
+  <meta property="og:description" content="دليل شامل وفائق السرعة للأسواق، المولات، الهايبر، المصانع والجملة، الكشري والمطاعم بالأسعار، المعالم، والمصالح الحكومية في مصر والسعودية والإمارات.">
+  <meta property="og:image" content="https://abuelkher3344-del.github.io/arab-souq-radar/assets/feature-1024x500.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+
+  <!-- Top App Header -->
+  <header class="app-header">
+    <div class="header-top">
+      <div class="brand-wrap">
+        <img class="brand-icon" src="./assets/logo.svg" alt="Arab Souq & Deals Radar" width="42" height="42">
+        <div class="brand-titles">
+          <div class="brand-title" id="brandTitle">دليل الأسواق والعروض العربي</div>
+          <div class="brand-sub">
+            <span class="online-dot" id="onlineDot"></span>
+            <span id="onlineStatusText">أونلاين + جاهز أوفلاين</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <button class="icon-pill-btn" id="langToggleBtn" type="button" aria-label="تبديل اللغة">EN</button>
+        <button class="icon-pill-btn" id="themeQuickBtn" type="button" aria-label="الوضع الليلي والنهاري">🌙</button>
+        <button class="icon-pill-btn" id="settingsQuickBtn" type="button" aria-label="الإعدادات">⚙️</button>
+      </div>
+    </div>
+
+    <!-- Instant 3-Country Selector (Egypt, Saudi Arabia, UAE ONLY) -->
+    <nav class="country-bar" aria-label="اختيار الدولة">
+      <button class="country-btn active" type="button" data-country="eg">
+        <span class="flag">🇪🇬</span><span data-i18n="country_eg">مصر</span>
+      </button>
+      <button class="country-btn" type="button" data-country="sa">
+        <span class="flag">🇸🇦</span><span data-i18n="country_sa">السعودية</span>
+      </button>
+      <button class="country-btn" type="button" data-country="ae">
+        <span class="flag">🇦🇪</span><span data-i18n="country_ae">الإمارات</span>
+      </button>
+    </nav>
+  </header>
+
+  <main class="app-main">
+    <!-- ==================== VIEW 1: DIRECTORY ==================== -->
+    <section class="view-panel active" id="view-directory">
+      <!-- Global Instant Search + City Chips -->
+      <div class="search-card">
+        <div class="search-input-wrap">
+          <span class="search-icon">🔍</span>
+          <input type="search" id="globalSearch" class="search-input"
+            placeholder="ابحث بالاسم، المنتج، المصنع، الكشري، الجوازات، المنطقة، أو السعر..."
+            autocomplete="off">
+          <button type="button" id="clearSearchBtn" class="clear-search-btn" aria-label="مسح البحث">✕</button>
+        </div>
+        <div class="chip-row" id="cityChips" role="tablist" aria-label="تصفية حسب المدينة"></div>
+      </div>
+
+      <!-- One-Tap Visual Category Cards (Zero Nested Dropdowns) -->
+      <div class="pillars-grid" id="pillarsGrid"></div>
+
+      <!-- One-Tap Sub-Category Filter Chips -->
+      <div class="subfilter-bar" id="subfilterBar">
+        <div class="subfilter-head">
+          <span id="activePillarHeading">جميع الأقسام</span>
+          <span id="resultsCountBadge">0 نتيجة</span>
+        </div>
+        <div class="chip-row" id="subCategoryChips"></div>
+      </div>
+
+      <!-- Results Cards Grid -->
+      <div class="cards-grid" id="placesGrid"></div>
+    </section>
+
+    <!-- ==================== VIEW 2: LIVE DEALS RADAR ==================== -->
+    <section class="view-panel" id="view-deals">
+      <div class="tool-section">
+        <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;">
+          <div>
+            <h2 class="tool-title">🔥 <span data-i18n="deals_title">رادار العروض والتخفيضات المتجدد</span></h2>
+            <p class="tool-sub" id="dealsSubText">أقوى عروض الهايبر ماركت، الجملة، والمطاعم — يعمل أونلاين ويُحفظ للعمل أوفلاين.</p>
+          </div>
+          <button class="btn btn-primary btn-sm" id="refreshDealsBtn" type="button">🔄 <span data-i18n="refresh_deals">تحديث العروض</span></button>
+        </div>
+        <div class="chip-row" id="dealsFilterChips"></div>
+      </div>
+      <div class="cards-grid" id="dealsGrid"></div>
+    </section>
+
+    <!-- ==================== VIEW 3: CAMERA PRICE SCANNER & CALCULATOR ==================== -->
+    <section class="view-panel" id="view-scanner">
+      <!-- Camera & Image Price Scanner -->
+      <div class="tool-section">
+        <h2 class="tool-title">📷 <span data-i18n="scanner_title">كاشف الأسعار بالكاميرا والمسح الضوئي</span></h2>
+        <p class="tool-sub" data-i18n="scanner_sub">صوّر ملصق سعر أو فاتورة أو قائمة أسعار بالكاميرا أو اختر صورة من جهازك لاستخراج الأرقام وإرسالها فوراً للحاسبة أو السلة.</p>
+
+        <div class="camera-stage" id="cameraStage">
+          <video id="cameraVideo" playsinline autoplay muted style="display:none;"></video>
+          <img id="scanPreviewImg" alt="Preview" style="display:none;">
+          <canvas id="scanCanvas" style="display:none;"></canvas>
+          <div class="camera-placeholder" id="cameraPlaceholder">
+            📸 <span data-i18n="camera_hint">اضغط «تشغيل الكاميرا» أو «اختيار صورة» لمسح ملصق السعر أو الفاتورة</span>
+          </div>
+        </div>
+
+        <div class="card-actions" style="margin-bottom:12px;">
+          <button class="btn btn-primary btn-grow" id="startCameraBtn" type="button">📷 <span data-i18n="open_camera">تشغيل الكاميرا</span></button>
+          <button class="btn btn-gold" id="capturePhotoBtn" type="button" style="display:none;">⚡ <span data-i18n="capture_photo">التقاط ومسح</span></button>
+          <button class="btn btn-outline" id="stopCameraBtn" type="button" style="display:none;">⏹ <span data-i18n="stop_camera">إيقاف</span></button>
+          <label class="btn btn-outline btn-grow" for="uploadPriceImg" style="margin:0;">
+            🖼️ <span data-i18n="choose_image">اختيار صورة من الجهاز</span>
+          </label>
+          <input type="file" id="uploadPriceImg" accept="image/*" capture="environment" style="display:none;">
+          <button class="btn btn-outline btn-sm" id="enhanceImgBtn" type="button">✨ <span data-i18n="enhance_clarity">تحسين الوضوح</span></button>
+        </div>
+
+        <div id="ocrStatusBox" class="result-banner" style="display:none;margin-bottom:10px;">
+          <span id="ocrStatusText"></span>
+        </div>
+
+        <!-- Quick Text/Numbers Extractor (Works 100% Offline too) -->
+        <div class="field">
+          <label for="ocrTextInput" data-i18n="ocr_text_label">النص أو الأرقام المستخرجة (يدعم الأرقام العربية ٠١٢٣ والإنجليزية — يمكنك لصق أو كتابة أي نص لاستخراج الأسعار فوراً):</label>
+          <div style="display:flex;gap:8px;">
+            <input type="text" id="ocrTextInput" placeholder="مثال: سعر الكرتونة 450 ج.م بعد الخصم 360">
+            <button class="btn btn-primary btn-sm" id="extractNumbersBtn" type="button" data-i18n="extract_btn">استخراج</button>
+          </div>
+        </div>
+        <div class="detected-chips" id="detectedNumbersWrap"></div>
+      </div>
+
+      <!-- Discount & Savings Calculator -->
+      <div class="tool-section">
+        <h2 class="tool-title">🧮 <span data-i18n="calc_discount_title">حاسب الخصم والسعر النهائي والتوفير</span></h2>
+        <div class="form-grid">
+          <div class="field">
+            <label for="calcPrice" data-i18n="orig_price">السعر الأصلي</label>
+            <input type="number" id="calcPrice" min="0" step="any" placeholder="0">
+          </div>
+          <div class="field">
+            <label for="calcDiscountPct" data-i18n="discount_pct">نسبة الخصم %</label>
+            <input type="number" id="calcDiscountPct" min="0" max="100" step="any" placeholder="20">
+          </div>
+          <div class="field">
+            <label for="calcQty" data-i18n="qty_label">الكمية / العدد</label>
+            <input type="number" id="calcQty" min="1" step="1" value="1">
+          </div>
+        </div>
+        <div class="result-banner">
+          <div>
+            <div style="font-size:0.8rem;color:var(--text-muted);" data-i18n="final_total">السعر النهائي بعد الخصم</div>
+            <div class="result-big" id="calcFinalOut">0</div>
+          </div>
+          <div>
+            <div style="font-size:0.8rem;color:var(--text-muted);" data-i18n="you_save">إجمالي التوفير</div>
+            <div style="font-size:1.1rem;color:var(--gold);" id="calcSavedOut">0</div>
+          </div>
+          <button class="btn btn-primary btn-sm" id="addCalcToBasketBtn" type="button">➕ <span data-i18n="add_to_basket">أضف للسلة</span></button>
+        </div>
+      </div>
+
+      <!-- Wholesale vs Retail / Pack Comparator -->
+      <div class="tool-section">
+        <h2 class="tool-title">⚖️ <span data-i18n="compare_title">مقارن أسعار الجملة والقطاعي والعبوات</span></h2>
+        <p class="tool-sub" data-i18n="compare_sub">قارن بين عبوتين أو سعر الجملة والقطاعي لمعرفة الأوفر لكل وحدة (كجم / قطعة / لتر).</p>
+        <div class="form-grid">
+          <div class="field">
+            <label for="cmpPriceA" data-i18n="offer_a_price">سعر العرض (أ)</label>
+            <input type="number" id="cmpPriceA" min="0" step="any" placeholder="450">
+          </div>
+          <div class="field">
+            <label for="cmpQtyA" data-i18n="offer_a_qty">الكمية/الوزن (أ)</label>
+            <input type="number" id="cmpQtyA" min="0.01" step="any" placeholder="12">
+          </div>
+          <div class="field">
+            <label for="cmpPriceB" data-i18n="offer_b_price">سعر العرض (ب)</label>
+            <input type="number" id="cmpPriceB" min="0" step="any" placeholder="45">
+          </div>
+          <div class="field">
+            <label for="cmpQtyB" data-i18n="offer_b_qty">الكمية/الوزن (ب)</label>
+            <input type="number" id="cmpQtyB" min="0.01" step="any" placeholder="1">
+          </div>
+        </div>
+        <div class="result-banner" id="compareResultBox">
+          <span id="compareResultText">أدخل أسعار وكميات العرضين للمقارنة الفورية</span>
+        </div>
+      </div>
+
+      <!-- Smart Shopping Basket -->
+      <div class="tool-section">
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px;">
+          <h2 class="tool-title" style="margin:0;">🛒 <span data-i18n="basket_title">سلة المشتريات وحاسب الإجمالي</span></h2>
+          <button class="btn btn-outline btn-sm" id="clearBasketBtn" type="button" data-i18n="clear_all">مسح الكل</button>
+        </div>
+        <div class="form-grid">
+          <div class="field">
+            <label for="basketItemName" data-i18n="item_name">اسم الصنف</label>
+            <input type="text" id="basketItemName" placeholder="أرز / كشري / قماش...">
+          </div>
+          <div class="field">
+            <label for="basketItemPrice" data-i18n="unit_price">سعر الوحدة</label>
+            <input type="number" id="basketItemPrice" min="0" step="any" placeholder="50">
+          </div>
+          <div class="field">
+            <label for="basketItemQty" data-i18n="qty_label">الكمية</label>
+            <input type="number" id="basketItemQty" min="1" step="1" value="1">
+          </div>
+        </div>
+        <button class="btn btn-primary btn-sm" id="addBasketItemBtn" type="button" style="margin-bottom:12px;">➕ <span data-i18n="add_item">إضافة للسلة</span></button>
+        <div id="basketList"></div>
+        <div class="result-banner" style="margin-top:10px;">
+          <span data-i18n="basket_total_label">إجمالي السلة</span>
+          <span class="result-big" id="basketGrandTotal">0</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 4: FAVORITES & TRIP LIST ==================== -->
+    <section class="view-panel" id="view-trips">
+      <div class="tool-section">
+        <h2 class="tool-title">⭐ <span data-i18n="favs_title">الأماكن المفضلة ومشاويرك المحفوظة</span></h2>
+        <p class="tool-sub" data-i18n="favs_sub">جميع الأماكن المحفوظة تعمل أوفلاين مع زر فتح فوري على خرائط جوجل.</p>
+        <div class="cards-grid" id="favoritesGrid"></div>
+      </div>
+
+      <div class="tool-section">
+        <h2 class="tool-title">📝 <span data-i18n="trip_notes_title">قائمة المشاوير والمشتريات الشخصية</span></h2>
+        <div style="display:flex;gap:8px;margin-bottom:12px;">
+          <input type="text" id="tripTodoInput" class="search-input" style="padding:10px 14px;" placeholder="أضف مشواراً أو غرضاً للشراء (مثل: أقمشة الغورية، تجديد الجواز)...">
+          <button class="btn btn-primary" id="addTripTodoBtn" type="button">➕</button>
+        </div>
+        <div id="tripTodosList"></div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 5: SETTINGS ==================== -->
+    <section class="view-panel" id="view-settings">
+      <div class="tool-section">
+        <h2 class="tool-title">⚙️ <span data-i18n="settings_title">الإعدادات الشاملة والتخصيص</span></h2>
+
+        <div class="setting-row">
+          <div>
+            <strong data-i18n="theme_label">المظهر (الوضع النهاري / الوضع الليلي)</strong>
+            <div style="font-size:0.82rem;color:var(--text-muted);" data-i18n="theme_desc">ألوان هادئة مريحة للعين بدون توهج</div>
+          </div>
+          <div style="display:flex;gap:8px;">
+            <button class="btn btn-outline btn-sm" id="setLightBtn" type="button">☀️ <span data-i18n="light_mode">نهاري</span></button>
+            <button class="btn btn-outline btn-sm" id="setDarkBtn" type="button">🌙 <span data-i18n="dark_mode">ليلي</span></button>
+          </div>
+        </div>
+
+        <div class="setting-row">
+          <div>
+            <strong data-i18n="lang_label">اللغة واتجاه الواجهة</strong>
+            <div style="font-size:0.82rem;color:var(--text-muted);" data-i18n="lang_desc">تبديل فوري بين العربية (RTL) والإنجليزية (LTR)</div>
+          </div>
+          <div style="display:flex;gap:8px;">
+            <button class="btn btn-outline btn-sm" id="setArBtn" type="button">العربية</button>
+            <button class="btn btn-outline btn-sm" id="setEnBtn" type="button">English</button>
+          </div>
+        </div>
+
+        <div class="setting-row">
+          <div>
+            <strong data-i18n="font_size_label">حجم الخط</strong>
+            <div style="font-size:0.82rem;color:var(--text-muted);" data-i18n="font_size_desc">كبّر الخط لقراءة أوضح على الموبايل</div>
+          </div>
+          <div style="display:flex;gap:6px;">
+            <button class="btn btn-outline btn-sm" data-font="0.92" type="button">A-</button>
+            <button class="btn btn-outline btn-sm" data-font="1" type="button">A</button>
+            <button class="btn btn-outline btn-sm" data-font="1.12" type="button">A+</button>
+            <button class="btn btn-outline btn-sm" data-font="1.22" type="button">A++</button>
+          </div>
+        </div>
+
+        <div class="setting-row">
+          <div>
+            <strong data-i18n="default_country_label">الدولة الافتراضية عند الفتح</strong>
+            <div style="font-size:0.82rem;color:var(--text-muted);" data-i18n="default_country_desc">يتم تحميلها لحظياً فور تشغيل التطبيق</div>
+          </div>
+          <select id="defaultCountrySelect" class="icon-pill-btn" style="padding:6px 12px;">
+            <option value="eg">🇪🇬 مصر — Egypt</option>
+            <option value="sa">🇸🇦 السعودية — Saudi Arabia</option>
+            <option value="ae">🇦🇪 الإمارات — UAE</option>
+          </select>
+        </div>
+
+        <div class="setting-row">
+          <div>
+            <strong data-i18n="backup_label">النسخ الاحتياطي وإدارة البيانات المحلية</strong>
+            <div style="font-size:0.82rem;color:var(--text-muted);" data-i18n="backup_desc">حفظ المفضلة، السلة، وقوائم الأسعار المخصصة كملف JSON</div>
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button class="btn btn-primary btn-sm" id="exportDataBtn" type="button">⬇️ <span data-i18n="export_json">تصدير</span></button>
+            <label class="btn btn-outline btn-sm" for="importDataInput" style="margin:0;">⬆️ <span data-i18n="import_json">استيراد</span></label>
+            <input type="file" id="importDataInput" accept="application/json" style="display:none;">
+          </div>
+        </div>
+
+        <div class="setting-row">
+          <div>
+            <strong>أبو الخير للتقنية — Abuelkher Tech</strong>
+            <div style="font-size:0.82rem;color:var(--text-muted);">الإصدار 1.0.0 • Offline-First PWA • مصر، السعودية، والإمارات</div>
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <a class="btn btn-outline btn-sm" href="./privacy.html" target="_blank" rel="noopener">🔒 <span data-i18n="privacy_link">سياسة الخصوصية</span></a>
+            <a class="btn btn-outline btn-sm" href="https://abuelkher3344-del.github.io/" target="_blank" rel="noopener">🌐 <span data-i18n="portal_link">بوابة أبو الخير للتقنية</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Sticky Mobile-First Bottom Navigation -->
+  <nav class="bottom-nav" aria-label="التنقل الرئيسي">
+    <button class="nav-tab active" type="button" data-view="directory">
+      <span class="tab-ico">🧭</span><span data-i18n="nav_directory">الدليل</span>
+    </button>
+    <button class="nav-tab" type="button" data-view="deals">
+      <span class="tab-ico">🔥</span><span data-i18n="nav_deals">العروض</span>
+    </button>
+    <button class="nav-tab" type="button" data-view="scanner">
+      <span class="tab-ico">📷</span><span data-i18n="nav_scanner">الكاشف</span>
+    </button>
+    <button class="nav-tab" type="button" data-view="trips">
+      <span class="tab-ico">⭐</span><span data-i18n="nav_trips">مشاويري</span>
+    </button>
+    <button class="nav-tab" type="button" data-view="settings">
+      <span class="tab-ico">⚙️</span><span data-i18n="nav_settings">الإعدادات</span>
+    </button>
+  </nav>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Load Active Country On-Demand inside app.js for Ultra-Fast Startup -->
+  <script src="./app.js" defer></script>
+</body>
+</html>

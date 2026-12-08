@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b2e2d"/>
+      <stop offset="52%" stop-color="#0a2033"/>
+      <stop offset="100%" stop-color="#071324"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="46%" r="52%">
+      <stop offset="0%" stop-color="#f5c451" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#14b8a6" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#071324" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fde68a"/>
+      <stop offset="50%" stop-color="#f5b83d"/>
+      <stop offset="100%" stop-color="#c98512"/>
+    </linearGradient>
+    <linearGradient id="tealGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2dd4bf"/>
+      <stop offset="100%" stop-color="#0d9488"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded Squircle Base -->
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#bgGrad)"/>
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#glow)"/>
+  <rect x="24" y="24" width="464" height="464" rx="104" fill="none" stroke="url(#goldGrad)" stroke-opacity="0.32" stroke-width="4"/>
+
+  <!-- Subtle Concentric Radar Rings -->
+  <circle cx="256" cy="248" r="186" fill="none" stroke="#2dd4bf" stroke-opacity="0.14" stroke-width="3" stroke-dasharray="10 10"/>
+  <circle cx="256" cy="248" r="142" fill="none" stroke="#f5b83d" stroke-opacity="0.22" stroke-width="3"/>
+  <circle cx="256" cy="248" r="98" fill="none" stroke="#2dd4bf" stroke-opacity="0.28" stroke-width="2.5"/>
+
+  <!-- Arabesque Arch / Souq Bag Silhouette -->
+  <path d="M168 208 C168 134 212 96 256 96 C300 96 344 134 344 208 L368 358 C372 384 352 406 326 406 L186 406 C160 406 140 384 144 358 Z"
+        fill="#0d2638" stroke="url(#goldGrad)" stroke-width="10" stroke-linejoin="round"/>
+
+  <!-- Inner Golden Arch -->
+  <path d="M204 206 C204 156 228 134 256 134 C284 134 308 156 308 206"
+        fill="none" stroke="url(#tealGrad)" stroke-width="10" stroke-linecap="round"/>
+
+  <!-- Central Location Radar Pin -->
+  <path d="M256 178 C218 178 188 208 188 246 C188 296 256 364 256 364 C256 364 324 296 324 246 C324 208 294 178 256 178 Z"
+        fill="url(#goldGrad)"/>
+
+  <!-- Inner Pin Circle & Star Spark -->
+  <circle cx="256" cy="244" r="34" fill="#091c2b"/>
+  <path d="M256 218 L263 237 L282 244 L263 251 L256 270 L249 251 L230 244 L249 237 Z" fill="#2dd4bf"/>
+
+  <!-- Radar Signal Arcs Top-Right -->
+  <path d="M352 132 A 54 54 0 0 1 384 164" fill="none" stroke="#fde68a" stroke-width="8" stroke-linecap="round"/>
+  <path d="M364 106 A 84 84 0 0 1 412 154" fill="none" stroke="#2dd4bf" stroke-width="7" stroke-linecap="round" stroke-opacity="0.85"/>
+</svg>

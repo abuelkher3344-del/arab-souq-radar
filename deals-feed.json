@@ -1,0 +1,66 @@
+{
+  "updatedAt": "2026-12-08T05:50:00+03:00",
+  "version": "1.0.0",
+  "liveHighlights": {
+    "eg": [
+      {
+        "id": "eg-live-1",
+        "titleAr": "رادار اليوم: تخفيضات كبرى على السلع التموينية والأجهزة بكارفور وهايبر وان",
+        "titleEn": "Today's Radar: Major Discounts on Groceries & Appliances at Carrefour & Hyper One",
+        "storeAr": "رادار عروض مصر",
+        "storeEn": "Egypt Live Radar",
+        "category": "malls_markets",
+        "oldPrice": 1200,
+        "newPrice": 899,
+        "discountPct": 25,
+        "validUntilAr": "محدّث أونلاين اليوم",
+        "validUntilEn": "Updated Online Today",
+        "badgeAr": "مباشر الآن",
+        "badgeEn": "LIVE NOW",
+        "noteAr": "يشمل باقات السوبر ماركت والأدوات المنزلية في القاهرة والإسكندرية",
+        "noteEn": "Includes supermarket bundles & homeware in Cairo & Alexandria",
+        "mapQuery": "Carrefour Egypt"
+      }
+    ],
+    "sa": [
+      {
+        "id": "sa-live-1",
+        "titleAr": "رادار اليوم: عروض منتصف الأسبوع القوية في العثيم وبنده وإكسترا",
+        "titleEn": "Today's Radar: Mid-Week Mega Offers at Othaim, Panda & eXtra",
+        "storeAr": "رادار عروض السعودية",
+        "storeEn": "Saudi Live Radar",
+        "category": "malls_markets",
+        "oldPrice": 350,
+        "newPrice": 249,
+        "discountPct": 29,
+        "validUntilAr": "محدّث أونلاين اليوم",
+        "validUntilEn": "Updated Online Today",
+        "badgeAr": "مباشر الآن",
+        "badgeEn": "LIVE NOW",
+        "noteAr": "ساري في الرياض وجدة والشرقية والقصيم",
+        "noteEn": "Valid across Riyadh, Jeddah, Eastern Province & Qassim",
+        "mapQuery": "أسواق العثيم الرياض"
+      }
+    ],
+    "ae": [
+      {
+        "id": "ae-live-1",
+        "titleAr": "رادار اليوم: عروض نهاية الأسبوع باللولو وكارفور ودراغون مارت",
+        "titleEn": "Today's Radar: Weekend Offers at LuLu, Carrefour & Dragon Mart",
+        "storeAr": "رادار عروض الإمارات",
+        "storeEn": "UAE Live Radar",
+        "category": "malls_markets",
+        "oldPrice": 400,
+        "newPrice": 279,
+        "discountPct": 30,
+        "validUntilAr": "محدّث أونلاين اليوم",
+        "validUntilEn": "Updated Online Today",
+        "badgeAr": "مباشر الآن",
+        "badgeEn": "LIVE NOW",
+        "noteAr": "متاح في دبي وأبوظبي والشارقة وعجمان",
+        "noteEn": "Available in Dubai, Abu Dhabi, Sharjah & Ajman",
+        "mapQuery": "LuLu Hypermarket Dubai"
+      }
+    ]
+  }
+}
