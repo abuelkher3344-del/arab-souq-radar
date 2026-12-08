@@ -1139,10 +1139,19 @@
   }
 
   // ==================== INIT ====================
+  function applyHashRoute() {
+    const h = (window.location.hash || '').replace('#', '').trim();
+    if (['directory', 'deals', 'scanner', 'trips', 'settings'].includes(h)) {
+      switchView(h);
+    }
+  }
+
   async function init() {
     applyPreferences();
     bindEvents();
     await selectCountry(state.defaultCountry || 'eg');
+    applyHashRoute();
+    window.addEventListener('hashchange', applyHashRoute);
     fetchLiveDealsFeed().then(() => { if (activeView === 'deals') renderDeals(); });
 
     if ('serviceWorker' in navigator) {
